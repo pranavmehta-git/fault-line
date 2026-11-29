@@ -41257,6 +41257,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-16188f3c",
+      "date": "2026-11-29",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "X adds teen parental controls amid lawsuits over Grok - The Rundown AI",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DZE9LbkJVc19xaFRjSmhtdUxZWjNsNVFOQ3FROXk1NzhBd3A5MG1TNmp0NFZNcGdZazFGbkc4WE0xTmpvY2NhWC1tU1VBU1hTTWJVd1Vmd0tmeU1HZy14dzFsZXdYcS1MNmlySjY3UE93anFSS1E?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
