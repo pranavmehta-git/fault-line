@@ -41277,6 +41277,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-7179d850",
+      "date": "2026-11-29",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Grok Connectors: Every App Grok Can Reach (2026 List) - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uRkRMenhWTEM1eGFHdHVLMzlhN3A4R2p3OS1CNWZYbDZfRHdQN0tKUzVGZ1F4YkV3ck1yWUdxM21NbWtpX2RhUG1WaFI?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
