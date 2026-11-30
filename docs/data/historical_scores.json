@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "generated_at": "2026-11-30T05:33:26.458156Z",
+  "generated_at": "2026-11-30T17:58:13.540214Z",
   "half_life_days": 90,
   "event_horizon_days": 365,
   "snapshots": [
@@ -48,8 +48,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -102,8 +102,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -156,8 +156,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -210,8 +210,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -264,8 +264,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -318,8 +318,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -372,8 +372,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -426,8 +426,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -480,8 +480,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -534,8 +534,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -588,8 +588,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -642,8 +642,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -696,8 +696,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -750,8 +750,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -804,8 +804,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -858,8 +858,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -912,8 +912,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -966,8 +966,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1020,8 +1020,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1074,8 +1074,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1128,8 +1128,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1182,8 +1182,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1236,8 +1236,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1290,8 +1290,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1344,8 +1344,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1398,8 +1398,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1452,8 +1452,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1506,8 +1506,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1560,8 +1560,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1614,8 +1614,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1668,8 +1668,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1722,8 +1722,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1776,8 +1776,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1830,8 +1830,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1884,8 +1884,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1938,8 +1938,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -1992,8 +1992,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2046,8 +2046,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2091,8 +2091,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2143,8 +2143,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2188,8 +2188,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2240,8 +2240,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2285,8 +2285,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2337,8 +2337,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2382,8 +2382,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2434,8 +2434,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2479,8 +2479,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2531,8 +2531,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2576,8 +2576,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2628,8 +2628,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2673,8 +2673,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2725,8 +2725,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2770,8 +2770,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2822,8 +2822,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2867,8 +2867,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -2919,8 +2919,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -2964,8 +2964,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3016,8 +3016,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3061,8 +3061,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3113,8 +3113,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3158,8 +3158,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3210,8 +3210,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3255,8 +3255,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3307,8 +3307,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3352,8 +3352,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3404,8 +3404,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3449,8 +3449,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3501,8 +3501,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3546,8 +3546,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3598,8 +3598,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3643,8 +3643,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3695,8 +3695,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3740,8 +3740,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3792,8 +3792,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3837,8 +3837,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3889,8 +3889,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -3934,8 +3934,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -3986,8 +3986,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -4031,8 +4031,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -4083,8 +4083,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -4128,8 +4128,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -4180,8 +4180,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -4225,8 +4225,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -4277,8 +4277,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -4322,8 +4322,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -4417,8 +4417,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -4462,8 +4462,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -4557,8 +4557,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -4602,8 +4602,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -4697,8 +4697,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -4742,8 +4742,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -4837,8 +4837,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -4882,8 +4882,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -4977,8 +4977,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5022,8 +5022,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5117,8 +5117,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5162,8 +5162,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5257,8 +5257,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5302,8 +5302,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5397,8 +5397,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5442,8 +5442,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5537,8 +5537,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5582,8 +5582,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5679,8 +5679,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5724,8 +5724,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5821,8 +5821,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -5866,8 +5866,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -5963,8 +5963,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6008,8 +6008,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6105,8 +6105,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6150,8 +6150,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6247,8 +6247,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6292,8 +6292,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6389,8 +6389,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6434,8 +6434,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6531,8 +6531,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6576,8 +6576,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6673,8 +6673,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6718,8 +6718,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6815,8 +6815,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -6860,8 +6860,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -6955,8 +6955,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7000,8 +7000,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7095,8 +7095,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7140,8 +7140,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7235,8 +7235,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7280,8 +7280,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7375,8 +7375,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7420,8 +7420,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7515,8 +7515,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7560,8 +7560,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7655,8 +7655,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7700,8 +7700,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7795,8 +7795,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7840,8 +7840,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -7935,8 +7935,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -7980,8 +7980,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8077,8 +8077,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8122,8 +8122,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8219,8 +8219,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8264,8 +8264,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8361,8 +8361,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8406,8 +8406,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8503,8 +8503,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8548,8 +8548,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8645,8 +8645,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8690,8 +8690,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8787,8 +8787,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8832,8 +8832,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -8929,8 +8929,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -8974,8 +8974,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9071,8 +9071,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9116,8 +9116,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9213,8 +9213,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9258,8 +9258,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9355,8 +9355,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9400,8 +9400,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9495,8 +9495,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9540,8 +9540,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9635,8 +9635,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9680,8 +9680,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9775,8 +9775,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9820,8 +9820,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -9915,8 +9915,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -9960,8 +9960,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10055,8 +10055,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10100,8 +10100,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10195,8 +10195,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10240,8 +10240,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10335,8 +10335,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10380,8 +10380,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10478,8 +10478,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10523,8 +10523,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10621,8 +10621,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10666,8 +10666,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10764,8 +10764,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10809,8 +10809,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -10907,8 +10907,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -10952,8 +10952,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11050,8 +11050,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11095,8 +11095,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11193,8 +11193,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11238,8 +11238,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11336,8 +11336,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11381,8 +11381,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11479,8 +11479,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11524,8 +11524,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11622,8 +11622,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11667,8 +11667,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11765,8 +11765,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11810,8 +11810,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -11907,8 +11907,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -11952,8 +11952,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12049,8 +12049,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12094,8 +12094,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12189,8 +12189,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12234,8 +12234,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12329,8 +12329,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12374,8 +12374,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12472,8 +12472,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12517,8 +12517,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12615,8 +12615,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12660,8 +12660,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12758,8 +12758,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12803,8 +12803,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -12901,8 +12901,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -12946,8 +12946,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -13043,8 +13043,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -13087,8 +13087,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -13132,8 +13132,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -13229,8 +13229,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -13273,8 +13273,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -13318,8 +13318,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -13415,8 +13415,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -13459,8 +13459,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -13504,8 +13504,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -13601,8 +13601,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -13645,8 +13645,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -13690,8 +13690,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -13787,8 +13787,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -13831,8 +13831,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -13876,8 +13876,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -13973,8 +13973,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14017,8 +14017,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14062,8 +14062,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -14156,8 +14156,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14200,8 +14200,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14245,8 +14245,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -14339,8 +14339,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14383,8 +14383,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14428,8 +14428,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -14522,8 +14522,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14566,8 +14566,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14611,8 +14611,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -14705,8 +14705,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14749,8 +14749,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14794,8 +14794,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -14888,8 +14888,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -14932,8 +14932,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -14977,8 +14977,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -15071,8 +15071,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -15117,8 +15117,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
         },
@@ -15162,8 +15162,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -15256,8 +15256,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -15302,8 +15302,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -15349,8 +15349,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
         }
@@ -15443,8 +15443,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -15489,8 +15489,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -15536,8 +15536,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
         }
@@ -15630,8 +15630,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -15676,8 +15676,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -15723,8 +15723,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         }
@@ -15817,8 +15817,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -15863,8 +15863,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -15910,8 +15910,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         }
@@ -16004,8 +16004,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16050,8 +16050,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -16097,8 +16097,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -16193,8 +16193,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16239,8 +16239,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -16286,8 +16286,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -16382,8 +16382,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16428,8 +16428,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -16475,8 +16475,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -16571,8 +16571,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16617,8 +16617,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -16664,8 +16664,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -16760,8 +16760,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16804,8 +16804,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -16851,8 +16851,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -16948,8 +16948,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -16992,8 +16992,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -17039,8 +17039,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -17142,8 +17142,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -17186,8 +17186,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -17231,8 +17231,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -17334,8 +17334,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -17378,8 +17378,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -17423,8 +17423,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -17526,8 +17526,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -17570,8 +17570,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -17615,8 +17615,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -17721,8 +17721,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -17767,8 +17767,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         },
@@ -17812,8 +17812,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -17919,8 +17919,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -17965,8 +17965,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -18010,8 +18010,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -18117,8 +18117,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -18165,8 +18165,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         },
@@ -18210,8 +18210,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -18317,8 +18317,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 2
         },
@@ -18365,8 +18365,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -18410,8 +18410,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -18517,8 +18517,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         },
@@ -18567,8 +18567,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -18612,8 +18612,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -18717,8 +18717,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -18767,8 +18767,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -18811,7 +18811,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
@@ -18855,8 +18855,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -18958,8 +18958,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -19008,8 +19008,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -19052,7 +19052,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -19099,8 +19099,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         }
@@ -19202,8 +19202,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -19252,8 +19252,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
         },
@@ -19296,7 +19296,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -19343,8 +19343,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         }
@@ -19446,8 +19446,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -19496,8 +19496,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -19540,7 +19540,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -19587,8 +19587,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -19690,8 +19690,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -19738,8 +19738,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -19782,7 +19782,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -19829,8 +19829,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -19931,8 +19931,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -19980,8 +19980,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -20024,7 +20024,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -20071,8 +20071,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -20172,8 +20172,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -20221,8 +20221,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -20265,7 +20265,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -20312,8 +20312,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -20413,8 +20413,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -20462,8 +20462,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -20506,7 +20506,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -20555,8 +20555,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         }
@@ -20656,8 +20656,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -20705,8 +20705,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -20749,7 +20749,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -20798,8 +20798,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -20899,8 +20899,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -20948,8 +20948,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -20992,7 +20992,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -21041,8 +21041,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -21142,8 +21142,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -21191,8 +21191,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -21235,7 +21235,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -21284,8 +21284,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         }
@@ -21382,8 +21382,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -21431,8 +21431,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         },
@@ -21478,7 +21478,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
@@ -21526,8 +21526,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -21624,8 +21624,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -21673,8 +21673,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -21720,7 +21720,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
@@ -21770,8 +21770,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -21868,8 +21868,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -21917,8 +21917,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
         },
@@ -21966,7 +21966,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
@@ -22016,8 +22016,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -22114,8 +22114,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -22163,8 +22163,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
         },
@@ -22212,7 +22212,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -22262,8 +22262,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         }
@@ -22360,8 +22360,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -22409,8 +22409,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -22458,7 +22458,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -22507,8 +22507,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -22607,8 +22607,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 5
         },
@@ -22656,8 +22656,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         },
@@ -22705,7 +22705,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -22755,8 +22755,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         }
@@ -22855,8 +22855,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -22904,8 +22904,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -22955,7 +22955,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 1
@@ -23005,8 +23005,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         }
@@ -23112,8 +23112,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -23163,8 +23163,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -23214,7 +23214,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
@@ -23265,8 +23265,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         }
@@ -23372,8 +23372,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -23423,8 +23423,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -23474,7 +23474,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
@@ -23525,8 +23525,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         }
@@ -23632,8 +23632,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -23683,8 +23683,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         },
@@ -23734,7 +23734,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
@@ -23785,8 +23785,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -23892,8 +23892,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -23943,8 +23943,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -23993,7 +23993,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
@@ -24044,8 +24044,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -24151,8 +24151,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -24202,8 +24202,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         },
@@ -24252,7 +24252,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
@@ -24302,8 +24302,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -24409,8 +24409,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -24460,8 +24460,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
@@ -24510,7 +24510,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
@@ -24560,8 +24560,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -24667,8 +24667,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -24718,8 +24718,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
         },
@@ -24766,7 +24766,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -24816,8 +24816,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         }
@@ -24921,8 +24921,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -24969,8 +24969,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
         },
@@ -25017,7 +25017,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -25067,8 +25067,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
         }
@@ -25170,8 +25170,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -25218,8 +25218,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -25266,7 +25266,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -25316,8 +25316,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         }
@@ -25413,8 +25413,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -25461,8 +25461,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -25509,7 +25509,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
@@ -25559,8 +25559,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         }
@@ -25655,8 +25655,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -25701,8 +25701,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -25749,7 +25749,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 3
@@ -25797,8 +25797,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 1
         }
@@ -25897,8 +25897,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         },
@@ -25943,8 +25943,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -25991,7 +25991,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
@@ -26041,8 +26041,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         }
@@ -26156,8 +26156,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         },
@@ -26204,8 +26204,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -26252,7 +26252,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -26302,8 +26302,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         }
@@ -26425,8 +26425,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -26479,8 +26479,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 4
         },
@@ -26532,7 +26532,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
@@ -26582,8 +26582,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -26710,8 +26710,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -26766,8 +26766,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 5
         },
@@ -26821,7 +26821,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
@@ -26873,8 +26873,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 4
         }
@@ -27004,8 +27004,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -27062,8 +27062,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         },
@@ -27117,7 +27117,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 4
@@ -27169,8 +27169,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -27300,8 +27300,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -27359,8 +27359,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
         },
@@ -27414,7 +27414,7 @@
               "items_triggered": []
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
@@ -27470,8 +27470,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 4
         }
@@ -27602,8 +27602,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -27662,8 +27662,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -27721,7 +27721,7 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
@@ -27777,8 +27777,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -27910,8 +27910,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -27970,8 +27970,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -28031,7 +28031,7 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
@@ -28087,8 +28087,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -28220,8 +28220,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -28280,8 +28280,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 4
         },
@@ -28341,7 +28341,7 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
@@ -28395,8 +28395,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -28528,8 +28528,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 2
         },
@@ -28588,8 +28588,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -28650,7 +28650,7 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
@@ -28704,8 +28704,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 5
         }
@@ -28836,8 +28836,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -28894,8 +28894,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -28956,7 +28956,7 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "worsening",
           "rank": 3
@@ -29008,8 +29008,8 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
           "trend": "improving",
           "rank": 5
         }
@@ -29084,7 +29084,7 @@
           "rank": 1
         },
         "anthropic": {
-          "total_score": 3.6,
+          "total_score": 3.7,
           "breakdown": {
             "compute_chips": {
               "score": 0.5,
@@ -29094,7 +29094,7 @@
               ]
             },
             "cloud": {
-              "score": 0.7,
+              "score": 0.78,
               "max": 2,
               "items_triggered": [
                 "B1",
@@ -29102,7 +29102,7 @@
               ]
             },
             "policy": {
-              "score": 0.89,
+              "score": 0.9,
               "max": 2,
               "items_triggered": [
                 "C1",
@@ -29140,8 +29140,8 @@
               ]
             }
           },
-          "events_count": 259,
-          "last_event_date": "2026-11-25",
+          "events_count": 261,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 2
         },
@@ -29198,8 +29198,8 @@
               ]
             }
           },
-          "events_count": 123,
-          "last_event_date": "2026-11-20",
+          "events_count": 124,
+          "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 4
         },
@@ -29260,13 +29260,13 @@
               ]
             }
           },
-          "events_count": 937,
+          "events_count": 939,
           "last_event_date": "2026-11-30",
           "trend": "stable",
           "rank": 3
         },
         "meta": {
-          "total_score": 0.8,
+          "total_score": 1.0,
           "breakdown": {
             "compute_chips": {
               "score": 0.21,
@@ -29300,7 +29300,7 @@
               ]
             },
             "talent_governance": {
-              "score": 0.45,
+              "score": 0.59,
               "max": 2,
               "items_triggered": [
                 "G1"
@@ -29312,13 +29312,13 @@
               "items_triggered": []
             }
           },
-          "events_count": 51,
-          "last_event_date": "2026-10-27",
-          "trend": "improving",
+          "events_count": 52,
+          "last_event_date": "2026-11-30",
+          "trend": "stable",
           "rank": 5
         }
       },
-      "systemic_index": 4.3
+      "systemic_index": 4.4
     }
   ]
 }

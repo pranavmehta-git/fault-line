@@ -41185,6 +41185,26 @@
       "historical": false
     },
     {
+      "id": "evt-48b73436",
+      "date": "2026-11-25",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "What Do SpaceX (SPCX) Grok Lawsuits Mean For Its AI Story? - Simply Wall St",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRGZKZXVrNGppQWVnU3JWZ1hQMS1mdkFTVDl1RmFSR2tVZUp2dnBTbFBGd3M5SWV5a1ZVX09HbGZ5SHprN0s2NGhXMU4tNFItdlV1VVJ5ZGlRVXVWMmxhN3RtQzlFX0Q0bkdFTDB5dVpha2FlU2pqUUNIWFNXTi1GdEg2MmU5dEJ3UTV3OFUtWVJCMG8tWEFxZVozbUhTZmRnaDNYQXViX25UZWxJWkhBa1RBUDF2VmNpRGtTTmVfWktUdnoyb0FFVlpkWDFzdkd3T3JSb2JaUV9ja2_SAeABQVVfeXFMTUNvQ3FxQmxlQmlOTHdzTm1zSzc2RHZmeFlDcWhtUHY5WENaeEE4MFZOOU4xY1RPVUpUelJPdVNWRnRxWU95LU5PeFN0UVgzQXg3VExQZUNGcnI0WlI3UTFiZzlZSThsbzlCX0p2TlpYdkZGU3BJSGpnT0g1QmhyZ3lVYndQNlc5cGFKM3YtWGJnTTQ5Y2NfZGYwc1pmSlN2VzQ1NVlrNmlOaTNVMTVKM05nSjJLQVZBQlFWZDVhaS1hcDVEbFg5SFAtV012SjlvY1BQLUdVa0xuMmxfemw5Nlo?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-33ec1e3c",
       "date": "2026-11-26",
       "lab": "openai",
@@ -41259,6 +41279,24 @@
       "historical": false
     },
     {
+      "id": "evt-ab52661c",
+      "date": "2026-11-28",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Muslim Girl founder sues X and xAI over Grok AI deepfakes - Modern Ghana",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QUVBvYmNRbWdKZHhYY1ZWVTZlQjZhMkpKV2tFcXdObXRhZE5Rd0E0U1VJRkdJYmNhMEZfNWFxd2k2ZWMtVVUxbkZra3BkQ19HQXlySHlkM2FLam1aR3fSAVxBVV95cUxPTU1kOTdWX295OFNLVkpXNFNwdWdoVEE3VUstSzZJNHE1NGVXM3ZESXVLdlI4emxUck51M3dhUDhtQmdhODA4bGl3X09SLWNENnlIazVRR09hS2diWA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-16188f3c",
       "date": "2026-11-29",
       "lab": "xai",
@@ -41310,6 +41348,80 @@
       ],
       "confidence": "low",
       "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-88d0e982",
+      "date": "2026-11-30",
+      "lab": "anthropic",
+      "dimension": "cloud",
+      "summary": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source_name": "TechCrunch AI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-cf1eabf9",
+      "date": "2026-11-30",
+      "lab": "anthropic",
+      "dimension": "policy",
+      "summary": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "C2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-829f4ab2",
+      "date": "2026-11-30",
+      "lab": "meta",
+      "dimension": "talent_governance",
+      "summary": "Greater Zurich: A frontier lab for physical AI",
+      "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "source_name": "MIT Technology Review",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-fb91ecdd",
+      "date": "2026-11-30",
+      "lab": "deepmind",
+      "dimension": "policy",
+      "summary": "Spotlight on Scribe Safety, Gemini Jev, and Grok Heads to Hospitals - Digital Health Wire",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRlBJMVlaeWxkRzZRWWppbHRpa0VHdWo0Wk1QNnA5alpXRzFTNW9GRFB6c1FSNDRjeTZDcXA3czNYdnZ4VUZSUlVzekJTNDZDcWdOZ3hKdzdhZVN4Rm5qcWMyTmowRUVxSnpfdERCYkZIUDJMMDRLdk9aRlkxb1o3Znpnb3JqWExGWFJVNVQ2MDdrLXd1TU50ZlNyR29vMFdPS01lYjhpMXVieGs?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
       "source_type": "news",
       "auto_classified": true,
       "historical": false
