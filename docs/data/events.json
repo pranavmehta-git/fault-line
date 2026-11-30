@@ -41295,6 +41295,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-e117d950",
+      "date": "2026-11-30",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows - MedCity News",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0lXWlktZXFsREdFalpodkE4S3JXdURCclpBeDk1RkNhQUp5WXl3T0J3anA0am9KX0NmYllQSUF2NlRGZEsyOUstSmhwMl85N01hX1RVZ2R6N3lTU01fYmNYb2Y4QmxIeTB5emc2MWVzcXRBQlFXdWFybVhYMU5SQ2JnTjl0aDBHYVZtRU9FUW5MY3p0cmt2Mmc3eEZrMzAwdVBKRFp1SGFKX3NJZDNqX28zSFpUS2hENGhQcGp3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
