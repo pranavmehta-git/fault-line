@@ -41479,6 +41479,251 @@
       "source_type": "lab_blog",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-b587b04d",
+      "date": "2026-12-01",
+      "lab": "openai",
+      "dimension": "policy",
+      "summary": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source_name": "TechCrunch AI",
+      "impact": 1,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "valuation",
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-b46c24d0",
+      "date": "2026-12-01",
+      "lab": "anthropic",
+      "dimension": "societal_impact",
+      "summary": "Anthropic seemed poised to end privacy \u2014 then its research dropped",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "infrastructure"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-7072bd05",
+      "date": "2026-12-01",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+      "source_url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source_name": "MIT Technology Review",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2e2f6d68",
+      "date": "2026-12-01",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Anthropic releases quantum code-breaking algorithm \u2014 but the Internet is safe for now",
+      "source_url": "https://www.nature.com/articles/d41586-026-03913-3",
+      "source_name": "Nature News",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-28f2e46d",
+      "date": "2026-12-01",
+      "lab": "openai",
+      "dimension": "cloud",
+      "summary": "OpenAI and AWS expand partnership at re:Invent",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_name": "OpenAI Blog",
+      "impact": -1,
+      "checklist_items_affected": [
+        "B1",
+        "B2"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "partnership",
+        "aws"
+      ],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-599d83bd",
+      "date": "2026-12-01",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "New Mexico DOJ sues Elon Musk and xAI over Grok's creation of sexually explicit images of children - KOAT",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPR0hnMlNvdjY4WmQ3OHVjdFRhYmJwNXpCODJCTkRuTFJCYWVHczJ3QjVGSG5lazctbmk3UGJqQmgzaE9lY0lBSDQtRzZxTXpCd0JuRFJ4aHpadllnbndBM3JoZExWejZmMlhCcm9JWE1kRUtmOFphVVNnTFg1OW5RZHREWUo0M0tOMm9DMDFvcXo?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "C2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ecc8b7cd",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children - New Mexico Political Report",
+      "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNN1VUZzJLX1Btc004VEFrbmlMbUJZVlFEVmtzeEtzVGsyUm9reGcyMTJpVnFSWDhwYXZEOVVTQll0cC1ldXozTkVoTkpRQVd1eVZraXRnMlBuNEhZSFNEbWZBaGtMaldJR1ZWandmTzU0SFBOYWF0R1JlazBrMkpEQ2VLQU45cU1nandRTHktbG1BZGMzandtT2dMNmxFQTU5bWtqN2RwZ1V0SGMzTzNhWEV3QWFkUGlNcEhyLU05UnVsS0ZJQXNKREg2OXk4OFdIMzFWY0ZlcFhBTXBzS2xFMXZodGJKMGkzZkJ2WjV4RQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-5c69211a",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Podcast: Is Grok a better doctor than your physician? - American Council on Science and Health",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWpKTW1hOUZFNDdWT1B4blZ2UGRFdG5IZHB0RGFOalA1Y1BlYnV4YTNtcE84bmxHUDBTUVppUk90WGZpZVlBdDU5b1JvbHVlWE14MDRGNjJLNXk1bUJqaTI3SGRPUFZfU3ZCeDFOT0tvemo5cG5UVlloM2JCVVFURnR2UFV2elZ2VWYtSQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-1c7492fe",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Fresh from Meta lawsuit win, New Mexico sues Elon Musk's xAI to block Grok from making AI-generated images of children - City Desk ABQ",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSnZJWDhJNmYzT3lFQk13ZjJ5ZjhXM0ZqUGhlVExEQzdlS0ZicVJBNnY5M1pPX3RrWU1rcENzZHZMUUcySGlxTzZSTlhybk5yTFc3ZDhPb2JFYmZobkY3WEpBTUtUYnN6T1gxMUkzam9KRUVTM0NUZVNHZHFsTEYwNC1SM29wZmN6aW9TZjluZ2t5TE1kSE9hamsxT1c0aU1mMUtNVzFjTHJiUmk0N2tKU3ZiLVVGWkNXNkVBOEI2eUt0QjVQTmY5aEMzaU05dU9jMkJ6NHFmZjRyR3lYc0dQaVJ4Yw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c62382d0",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "NMDOJ Sues Elon Musk and xAI - 96.3 KKOB",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMdWFyYnppMC1qaHhxUGlYelc3UVZzTUJlZVFaU3ZTaTc4ZWM3QUljU2VmZ1FEVG9zNFBaSFVqaE1uTXVWSjV2Mi1KUXdZWVVERHVSMnBISThUaVpTWjhORjVCZ3BYM1RGNEN0N2pwcDh3ZnQ0bE52UTN3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "C2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-634335f5",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Grok Privacy Policy: What xAI Collects and Who Sees It - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKV3daSXF4Q29FNnFxY0ttV2RBTTRzYkw1X2x0VE81RW1yZzFFS1kwRmNXV0tCMlF5VVAxYTBzYzJIdnlqMV9tYw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f98420eb",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "New Mexico xAI lawsuit: six defendants named in filing - NeoTeo",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTTZTemc0MzVsUVRkaWF0OWlSd2s1VVR5TlNUanF2X2RCcFhqMFBQakFYMjlIanhkUG0xSjFZeVZBYkpMOWh0YVRDc3c4SVpSdVlqbXN2Y1JqUEJabU1HckV2a3RSVTJkbjZodHNqbS0wRmpIdXdoRmYzaGxjUHZrRG9iaGcwZw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-6c0610e0",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "New Mexico\u2019s Grok lawsuit over child abuse images - NeoTeo",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWEo2VTc1cEdPMW5aQTZIcnRRTnJqQlVqX1FvcHdaNDVGdkE5VGo3VFM2cjRFOHdFR1FNQ1VBeHpoM2Z4a055T3JnTHM0OVNyaUEycklVdC1MQlVrMnhkMC1BTHd3OW85RmNWVWYwdUpneTZVbV9tNkFwVVd6bFZTdDA3cmhzUldrdTdRVGlzck8?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
