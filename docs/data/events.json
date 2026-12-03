@@ -41724,6 +41724,100 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-5af2ac3b",
+      "date": "2026-12-02",
+      "lab": "anthropic",
+      "dimension": "cloud",
+      "summary": "AWS is making Anthropic Claude available on-premises for the first time",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws",
+        "infrastructure"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-011bfa62",
+      "date": "2026-12-02",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source_name": "OpenAI Blog",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "partnership",
+        "revenue"
+      ],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ee9f4b7c",
+      "date": "2026-12-02",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Neighbors are suing Amazon, Meta, and Musk's xAI over data center harms - Quartz",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jTjIzd2huMUdaRk13UzVIelo4aW1ZaDhwdGNEOUc0VWg2M21NLTlvSzFDcU1CVU5VYU5kM1l6dGpjYzZ0Y2lpQUI3QjFLZS11ZzR0SmZWM21WNjFDdWN5VzljSFZha2tSa2F6TU9qUHpUNXYzcDBLV2RPbw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-560c820e",
+      "date": "2026-12-02",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Get GPT, Claude, Gemini, and Grok for life for $27.97 - BleepingComputer",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOREpKdjRSSHZOa25TTUlDWnI3b2RvRG9KZ2dBa0xZa09Pb3NpSU51S18tdDFiLUJMd2xKazFBZTM3amFFS1lOakVoUnJqdHdwcVhmdmFoWTVPTzQyNkpiS1FrdnNUN3dCU3ljUnZiZzl4dVFfSTBnc3NNb01NLVNXS3VMWGxxV21jR1ZMUHhTSUltS1QxNzN1WkRB0gGfAUFVX3lxTE1LdC1sbFcyRGJKME5EbmVNVGZqVWlZN3pqRUFnY2VualhpODFrOHNCMkVFTWc2U0tqWlVHb1VvR2tIcFNCa2UwQnlNdmdtQmVFTG1zMkxlNmhlWkN3YlpVSzNEMTRETFV6Qk1pVlYwTnZfT2EtLTFSZEZKZFJCb2ZodGlwajNuQUN6UWdrRVVoMmdPMjI4TmNzMDRuYjZrOA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-458de464",
+      "date": "2026-12-03",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Amazon, Meta, Elon Musk's xAI face lawsuits over data centre noise issues - Business Standard",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzZNTklEcnBlZ2JxREFnaHRUWl9aaWwyR2hVVFVwUXhyUE9qa3ExRUhvOGJVZlljN3dzTEQxSm8wS3l2bFBpZGNEajN3VEdyMDVQby1Ya24tNkQzZzF6NWk3MW9Qbmw4UDVMcEsyOXR4ZEI0QnFEOFR1WjM0WXhoTUlJWk1xMkpEb1VCb0RmZE0tVU0tSkFiTm1QTlZLV1dIb1piN0lBTFhMVmppRGVKbGdRdWxyNzlLZzJWMHFweU9BUDIxdXExenJCM3djUWpudUHSAdcBQVVfeXFMTS0tSnVmYkJwLTdySTcwdTUwc3E2SEV2cXRZRnhtMGNIclJWRW1SSURKNVMxOWJucDNxd3hEUlJJUGRWVlRINm1QVWZEaEhJdDJHOW16RnQwVUpLN0JTeV9WaUY1SEZVdUprUkx2NEZtdlpCYnpHYl84LXcwT0lBczhBUkhFTGlUcFktODNYUEVGUUVnSFJla3B4UG1MaW1wSy1IQy11S1dYQUQ3WkZVWFdlZlM5X2JzYXZNb3puVjlJQ2xLeHAxUUtwUGVEczJnU0Q2a0ZyWWs?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
