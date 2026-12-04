@@ -41946,6 +41946,61 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-5c53323f",
+      "date": "2026-12-04",
+      "lab": "anthropic",
+      "dimension": "talent_governance",
+      "summary": "Here\u2019s how AI is hijacking the drug industry from the inside",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "source_name": "MIT Technology Review",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1",
+        "G2"
+      ],
+      "confidence": "high",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d7fa8759",
+      "date": "2026-12-04",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "Expanding AI access for California\u2019s public servants",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source_name": "OpenAI Blog",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-9a7ed495",
+      "date": "2026-12-04",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "CYFD Lawsuit, Grok Lawsuit, Colder Temperatures, Spanish Dialect, Old Town Stroll - KRQE",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzNsUktydC1jMWxsNzZmVGNHTEdYQTVQZzRLdGtoclI0aVZwUHh1WmNQRTJFd1FBanVxZU1QalZVTDN3WG9iZGs0TEg0V09Ua3hHYzdNbW9pczFUWUhZOURLeU9ZNFZKQV9FMWhQN2VKLWNCOVRlMDdvWUlpaXJVTHpYV040b3o4cjBDbEg0UEVjUi1MNHowbWR0TnpDOHcxdGk3T1czZzRmVTZLMk9DR0lYONIBuAFBVV95cUxQTFpOem5QSm1vRnB3QTNTQ1NRcHQxd1JNNU5RbmtVOE93d3NFdkJ4YXdWRjl1elF2ZC1qWV9YUXZJUU9aRVlMa2Q3UnRRTHUwM2hYVVhMdk5OclF2ZzFla0M4VXNsNkJ4Y2JGeUFjU2pWS1oydlktbURxVGNaMWxXTG5Wd3M5U21CV1JrbGtRb3ViX3hWeWtTNVM2RkFwOGM5c19tOWwwQjFqaHd5Tlg2RHBsdHpCNk1r?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
