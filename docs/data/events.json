@@ -41818,6 +41818,134 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-2a55ad10",
+      "date": "2026-12-03",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4aef4a2d",
+      "date": "2026-12-03",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Jensen Huang\u2019s \u2018I Don\u2019t Recall\u2019 Testimony",
+      "source_url": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "source_name": "Wired",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e085b9e0",
+      "date": "2026-12-03",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source_url": "https://openai.com/business/customer-stories/intuit",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d1ce85e5",
+      "date": "2026-12-03",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "xAI rents out idle GPU capacity after overcommitting on compute - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fWnY2YWtfejBUYjROZERRUXZvV2hiMy1aZ3g5YmItejNYRzVLWEIxSW43THg3alJfYnk5V2lBZWF6UExqUlg3NDdyeWxUenhuNUthMVNGaDVWNzVHTEZLVkRLcXdob19pbW5JUW5CY25YcE92TldKQmxn?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-b9aa20bb",
+      "date": "2026-12-03",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "EU ban on sexual deepfakes comes into effect after Grok scandal over AI nudes - France 24",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHMtRU1fVTN6TTFJcDF5OWU5cUNSNHVselluYTRRUU1hRVJlQTRUTHBFQVFmU1JjWGhsSXYxVlRtaW5BLUg0RDV6YzJKd3F3SThVaHZDc0JVekluX0VMWS0wWUJlWW4tclVEak1yM0wtMVluVkNtSTNpZDJvdTZSZWs1dms0QzRDQXo1Y0xRSWVmYmYtTUQwZGVNM1NPQ2tMemRDeXdCcVVBZ1JGR1V3Q1NpZGJCN3IzVDI2ZW5n?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-40ae3ca2",
+      "date": "2026-12-03",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "\"This is a nothingburger\": OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models - The New Stack",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFT25nUE01cVpEVVdXTks5R2JfT1dVcUZLV3NuWDRpaWtZWjFOS1ZiWE9YaEpWa013eFJBVHE1YUE5dkZ3VjJzT0VqczdsZU85ZEd3YzB6TjhnZUVQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-660562ca",
+      "date": "2026-12-04",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "xAI, Meta and Amazon face data center noise and pollution lawsuits - ET Datacenters",
+      "source_url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdldKcHpReC1kVUtPc20xMVN2ODRtZEExSGwyRUFGcVhsU01PX3Q2WHNTQmNHZDhST3NpazBoNEhfX1hyVURRUlFuOTVfVVdhZWpzd24wU2JWTmhaVkViOXBYaXVGc1JLNEdibDdnUkRuTVpCNHRCYlBTOWJBcndDTEdJUDlDakVmeDhodGc3QTF0Rm51MG5BakM3bng0Z2hqd2ZpLWlWY2ZtanRQb1Vic2JzME1VbkphS0VkcUxsRWlTcjAtb3FjTmNkbHUySjJyN1JCQTl4OUpHa3lSeWxqQUhoWDhxbmtYWHNYb2RuMU1oaS1ObFVqTlBYZTlHWGZjWFVSZ2prZURXQ2NQVUh0UndMQmFwVHZQdl9IS2R4UjFWZ9IB6wFBVV95cUxNSzQ2NW5nLU1xdkwwR0dJOGxZdGlSandCeHNQVmt4YXA2Y2RuT0hEaEhFbmlUWExDdERpQ3RuRmdpTExNS2hCcHBnbVR4VTY3MTVqMDBiOHAzVVZVdjVmdnVZOUdUNmllOXNiWGhJZEdHQWVCQktURmlqQlNTNkRIVElvaDNrN3NkQUZ6NFVmRnk2VDd4c3dyb3VaMDNQd21CQmtZTmdhaEsyZ19OZFEzTnJzVVlPTXVmN25FR0k5czEyWkpXSlJYZjNfa1VEYXBNWGxMa0FmcVhFdGZqMlpIZ0Q5cEVVNnVlOFFV?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
