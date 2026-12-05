@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T05:31:49Z",
+  "last_updated": "2026-12-05T14:59:01Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -584,8 +584,8 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.294,
-              "evidence": 0.417,
+              "intensity": 0.298,
+              "evidence": 0.424,
               "corroborating_sources": 2
             },
             "G2": {
@@ -615,8 +615,8 @@
           }
         }
       },
-      "events_count": 955,
-      "last_event_date": "2026-12-04",
+      "events_count": 956,
+      "last_event_date": "2026-12-05",
       "top_drivers": [
         {
           "item": "B1",

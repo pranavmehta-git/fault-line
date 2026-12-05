@@ -42055,6 +42055,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-b9855ef0",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Post-Quantum Migration Agents: Factory Skill vs Grok Build - explainx.ai",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTklrSU9lT05janFGV1VnSnUzTkgtV2MxeVJIZ0dGWllZM0hiOXhsdlVfbVpXdXltSE9HOXBXTUtubVUtb0dXMGRoa0lieXUxYlA5ZDZRQ2F0ZWJ6Uy1ld0lYOFI5ZmJZRldaem5uZEJ4cURXZmxScFJzT2JyOS03Y09OaVh1X1cyVmM2RWRBdHQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
