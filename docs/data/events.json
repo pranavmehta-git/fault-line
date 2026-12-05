@@ -42073,6 +42073,122 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-db81ee86",
+      "date": "2026-12-05",
+      "lab": "openai",
+      "dimension": "cloud",
+      "summary": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2bda5034",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "SpaceX Seeks More GPU Capacity to Run Grok - TeslaNorth.com",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0Mkk3YW4wRXJaMzJFMXBJbm9KQlRvYjlVU014R0pKQjV3NGlkZm92WjRiUjdUX2V1RkkxR2dPLUJfZDZsNE5pd1VOREJhdWVqREhMd0ZFUDZFeGxObVNCbWlzeFU5Q1hqdzVSWXJxUUR3bGUwZHphX1JNZ2xJaVE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e7d6acb6",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Musk, xAI ignored warnings that Grok could generate sexual images of children, lawsuit alleges - The Cool Down",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWl9SNmhSdTJFTlZJRUNpUklycXg5azFKNTR5cGVBbmdxbGdPUHJocXc1MFJ2aTEyQTJ4TjczVm8yeURWQXIxWGhFODV0aE8wdTVvZFNkdzVQeUlnYUxYX2RPaEVsMVBfTjRxLTJMcUgwTEhrUXE3c0VjTmJNZ1E3OGhKNWhudFNXSHdv?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e51e40f6",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk \u201cdesperately\u201d wants rental compute for Grok. Got any spare? - Digg",
+      "source_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5sTWQ3RXVRUUNQNWFxa2ZzOXNES0ZIRC1zRkwtTmtzVU5BeDc0MlM1dWZraWx4c1J1YkxydlgwMHRUdw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-1c78f7ac",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX \u201cDesperately\u201d Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training - Wccftech",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2dGUExKY3hYQUJiYXZzTUx4UUtMc3NsOXBfRFlyX242U2swV2lCbnlGVVF4UzVnSmprdXVKRUk4X1N1X2xzQUVtVjR4MmlUSjB6a0dIQVpmbTBlSGo1dFp1UUhjbUxPSWRZb0p4eGE3NXBmZi1tT0I2dkFsRWh4eFBvVFhhRUlWUmZfUTFNY2p6QjRRb0lvSUxfTjZ5ZE3SAaQBQVVfeXFMTXFvdXZhaEMyRFh1YW05RTdPTTVrS1hvRUpOdUhQZjlobjdnWjlObFRDa3YzeUNWYkI3amxBNGNzQ25pWnI1TURyMlN2Wjl6aEpoSlY0MVE5MHlnWGZldUNZcG1DRldVRDRTSUFIbXdxeUczVlNIYlBsc2MxVzZWRmROb2lMY0tzbzRCRTVZMHprRmhLZnc0UGlFMDZrSHl2djhtNnI?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d93922aa",
+      "date": "2026-12-05",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk Issues Public Call for Live Nvidia GB300 Capacity as SpaceX Seeks Grok Inference Compute - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1WHFtR2NWQldLT0lwcE9sc0FDRHU1MWhUSjhOVXNkSnlxVmU2QndoMmNFTW1JVDIzWnBrNVV6b3I0RmlCYzdWMVNXRkFRUkZHaTM1eWthWFFxWEZNXy0tT2tFbmg4UXlIMlJ4WXVldlNNVlhZQUE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

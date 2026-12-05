@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:59:01Z",
+  "last_updated": "2026-12-05T23:40:49Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -161,7 +161,7 @@
           }
         },
         "cloud": {
-          "score": 1.02,
+          "score": 1.03,
           "max": 2,
           "items_triggered": [
             "B1",
@@ -169,8 +169,8 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.656,
-              "evidence": 1.909,
+              "intensity": 0.661,
+              "evidence": 1.95,
               "corroborating_sources": 10
             },
             "B2": {
@@ -281,7 +281,7 @@
           }
         }
       },
-      "events_count": 867,
+      "events_count": 868,
       "last_event_date": "2026-12-05",
       "top_drivers": [
         {
@@ -485,8 +485,8 @@
           ],
           "items": {
             "A1": {
-              "intensity": 0.486,
-              "evidence": 0.946,
+              "intensity": 0.489,
+              "evidence": 0.955,
               "corroborating_sources": 3
             },
             "A2": {
@@ -615,7 +615,7 @@
           }
         }
       },
-      "events_count": 956,
+      "events_count": 961,
       "last_event_date": "2026-12-05",
       "top_drivers": [
         {
@@ -633,7 +633,7 @@
         {
           "item": "A1",
           "dimension": "compute_chips",
-          "intensity": 0.486,
+          "intensity": 0.489,
           "corroborating_sources": 3
         }
       ],
