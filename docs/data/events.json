@@ -42001,6 +42001,60 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-7ee0379d",
+      "date": "2026-12-04",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "GLM-5.4 vs Grok 4.5: The 200K Pricing Cliff Explained - OrcaRouter",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wbjl1MmtZWGl0eHJubXpxWW1yLXYxMDc1Z0dlTnlMb2ZXWVR3ZlVXVlVEN19naHFMYWJDWTFEWU1QRlN1RUs2NTc2ZUNHTlpIYXhNXzVKU3RkZFQ0MFdV?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-801569b0",
+      "date": "2026-12-04",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "CYFD Lawsuit, Grok Lawsuit, Colder Temperatures, Spanish Dialect, Old Town Stroll - Yahoo",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTDYzNXZqVHVpNXQtUDdDQlBQUlQ2Ym9lZXBCN21Rdnp3WWt6eGlfejhUSVRTWEpocC1UeGtrTURTbWxadzJnSXMxVG1MV3d6UlJTWXdzS29lQl9vQ3lIYzZ0N1Rtb0I5NHFPem1lb2RWbnlqanFxM0NiT3luOXBNOUxmZTVGZkw2WVVj?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-99c653c7",
+      "date": "2026-12-05",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "OpenAI\u2019s annualized revenue reportedly hovers at $50B",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
