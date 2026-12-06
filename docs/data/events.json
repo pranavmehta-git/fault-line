@@ -42189,6 +42189,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-d9181f5a",
+      "date": "2026-12-06",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "NVIDIA GB300 for Grok: SpaceX's reported request - NeoTeo",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0pWUno2U3BST1BJekplU3JmYS1EMTdUSUdrNUR2bWRtMFFyTlcxSTRQcHk3MENIcEhSckdubmlVNlpRMU5NSkJxczAyVlRNVW52WEJuUkNWSlN6NDJLWUxsYlpyVHBZSktNRC1sQzBpS2d5UEVxV2tTUFBwdVQwRHVqa0hXUkVRSzRiX2wzUGY?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
