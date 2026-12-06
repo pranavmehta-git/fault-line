@@ -42209,6 +42209,42 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-2158beb8",
+      "date": "2026-12-06",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "xAI's Colossus 2 Set to Double Compute Capacity Within 30 Days - BASENOR - Tesla Accessories",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTdSUmpvS29MNHQzTVRhcXFlWThTeVlibmY1dVlkZV9nSnhQR1RtX3FhbHplMzFEX0pUZ3A3VTBkVkVwTkJRYVdwWGxNU0NTMjlVM3lLTkpCbFZ3OVJ1ZGlIVU9qbkxpOHVDSnBQUDBNVFp6QUlUMlBFX3lhR19wRmE5WWUtb0FkZ2FRV0oweVZfamM1ZUh6bk1OVWs?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-abbfaa1a",
+      "date": "2026-12-06",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk says SpaceX 'desperately' wants to rent GPUs for Grok inference - MLQ.ai",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ1JXVTBlQUprLTUxT3UzcnpGRVhvMFNCdWI5LW5ZaEc3eW94c3hGcVg5UnNXelJpR0hZNnQ1NXc5X3BCYUFfa3VkTkM1UnZBbTdRb2l6UjZhUG45dm50TkpLQmJLV3loMmVHTzNSOHNPM216TC1vdklEckI0aE0wT3hZbWdndENEbzYtX04tN2M?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-06T05:11:13Z",
+  "last_run": "2026-12-06T14:59:01Z",
   "run_status": "success",
   "sources_checked": [
     {
@@ -48,13 +48,13 @@
       "name": "EU AI Office Publications",
       "url": "https://digital-strategy.ec.europa.eu/en/rss.xml",
       "status": "ok",
-      "articles_found": 9
+      "articles_found": 8
     },
     {
       "name": "OpenAI Blog",
       "url": "https://openai.com/blog/rss.xml",
       "status": "ok",
-      "articles_found": 80
+      "articles_found": 79
     },
     {
       "name": "Google DeepMind Blog",
@@ -66,16 +66,16 @@
       "name": "Google News - xAI",
       "url": "https://news.google.com/rss/search?q=%22xAI%22%20OR%20%22Grok%22&hl=en-US&gl=US&ceid=US:en",
       "status": "ok",
-      "articles_found": 93
+      "articles_found": 100
     }
   ],
-  "events_processed": 2274,
-  "events_added": 1,
+  "events_processed": 2276,
+  "events_added": 2,
   "events_updated": 0,
   "scores_changed": [
     "openai",
     "anthropic"
   ],
-  "next_scheduled_run": "2026-12-06T06:00:00Z",
+  "next_scheduled_run": "2026-12-06T18:00:00Z",
   "pipeline_version": "1.0.0"
 }
