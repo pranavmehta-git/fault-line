@@ -42301,6 +42301,82 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-90fc5c03",
+      "date": "2026-12-07",
+      "lab": "openai",
+      "dimension": "cloud",
+      "summary": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-03566358",
+      "date": "2026-12-07",
+      "lab": "openai",
+      "dimension": "talent_governance",
+      "summary": "The Download: OpenAI\u2019s chief scientist has an AI slowdown plan",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source_name": "MIT Technology Review",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4624d4a4",
+      "date": "2026-12-07",
+      "lab": "openai",
+      "dimension": "talent_governance",
+      "summary": "OpenAI\u2019s chief scientist: \u201cWe must establish a stopping point\u201d",
+      "source_url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source_name": "MIT Technology Review",
+      "impact": 1,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c149f07d",
+      "date": "2026-12-07",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Grok simulated the entire College Football Playoff, including Notre Dame's potential quest for a National Championship - A to Z Sports",
+      "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOX3gyek40ZUR3dGZ3VGZTLXhBWjhuT3ExZHd6Wk81WG5ZNFFZbWVRZ0E5eVBTWGlfUWFIZUp3dEdudTdrNG5BUEczZnFzLXJKWVZSX2U3blA4RlNmb3puY0drMVhtWHFTRDI5dk9VQlRjdEpoemVaZFVNbWgwTWVtUllHS3dqR2pMeEdnR25idmUtSGN0Q19WZ0hhUTNEd0pDYVlSamZVZVc1ZnBielhJanFhZ3ZvaVFFRHV5QWVHZ2IzbVEyVngxbTU2dmNRSTJOV3k2S0pfMENrMGhrcFpLTERTZ0Nac2FUelhSODRUd2xnbm1rMnkyZWt4N0dOa2VzN096OGNKRGJmaW5mb2lfYw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "layoff"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

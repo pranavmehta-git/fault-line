@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T05:36:04Z",
+  "last_updated": "2026-12-07T18:02:56Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -169,8 +169,8 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.658,
-              "evidence": 1.92,
+              "intensity": 0.661,
+              "evidence": 1.952,
               "corroborating_sources": 10
             },
             "B2": {
@@ -241,7 +241,7 @@
           }
         },
         "talent_governance": {
-          "score": 1.41,
+          "score": 1.43,
           "max": 2,
           "items_triggered": [
             "G1",
@@ -249,8 +249,8 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.728,
-              "evidence": 2.672,
+              "intensity": 0.747,
+              "evidence": 2.948,
               "corroborating_sources": 8
             },
             "G2": {
@@ -281,13 +281,13 @@
           }
         }
       },
-      "events_count": 868,
-      "last_event_date": "2026-12-05",
+      "events_count": 871,
+      "last_event_date": "2026-12-07",
       "top_drivers": [
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.728,
+          "intensity": 0.747,
           "corroborating_sources": 8
         },
         {
@@ -615,7 +615,7 @@
           }
         }
       },
-      "events_count": 967,
+      "events_count": 968,
       "last_event_date": "2026-12-07",
       "top_drivers": [
         {
