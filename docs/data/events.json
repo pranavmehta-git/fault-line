@@ -42265,6 +42265,42 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-a10eea48",
+      "date": "2026-12-07",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Elon Musk\u2019s Rare Urgent GPU Rental Rush: Why Grok Needs External Computing Support Even With His Large In-House Cluster - 36Kr",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBtY2tFQ3Q2d0pVaXN6bHIxdUN1TlVDM1ViTmx0aUJPdjBEbkhiVF9OOGphVXVjN0J4Y2w5cUVWUVJkZFNjcWE3Sm1KSGRoTzM1OVZF?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-83ab164f",
+      "date": "2026-12-07",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk Grok Compute Rental Request: What He Asked For - NeoTeo",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2s0ejMxb1lkbXVVS2E0S2tFRy1aMnhRV3lZRDFaaDFaYlByMnZpM0tuV1c5RUZKRThMU3FIVzNDS296d3FUbVRVRXRRbVAtUXJDVFlqcWJjZktQTFlpWGRqai0takNDNDNVcm82MkVRaURjcWwyemJrdzlrUnoxUG5XM3VRMXI0SXY5RWE3WlA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
