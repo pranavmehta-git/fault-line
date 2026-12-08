@@ -42377,6 +42377,60 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-e04bc0e5",
+      "date": "2026-12-07",
+      "lab": "deepmind",
+      "dimension": "demand",
+      "summary": "Join Google and Kaggle\u2019s new AI Evaluation Intensive",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source_name": "Google DeepMind Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "D2"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "valuation"
+      ],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2d2d9c67",
+      "date": "2026-12-08",
+      "lab": "anthropic",
+      "dimension": "policy",
+      "summary": "An Ex-Anthropic Researcher Wants to Fix AI\u2019s Broken Safety Testing",
+      "source_url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "source_name": "Wired",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-b95fdae3",
+      "date": "2026-12-08",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "GROK BUILD can help protect your software against future quantum attacks. And it won't break the bank. Quantum computers could eventually crack the encryption protecting everything from bank accoun...",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGaW85dVF0NV84Z2ZrMlB0dS14cUZyOC01U2U2eUxqaWhfaUl1YmF1S1Ixc0RTWkhuY1dCYnVTUjNLT3E2NEI1TnZEN21GdTFhXzQzLVF3YkYyQU9wQVM0SmhWb19QVmw1WmlRUA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
