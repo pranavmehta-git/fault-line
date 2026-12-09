@@ -42561,6 +42561,42 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-d4149d2a",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Musk: \u201cGrok Imagine Gains Traction\u201d as It Tops Google\u2019s Veo on Vercel\u2019s Leaderboard. Good News for SpaceX - TIKR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcGZJc1JOT2Mtb085M2oxVzlzX0ZQR211WDhuY3dQVzNuWXNQY3AwZzNKNUF1a2Z5dWhWb2Rvb1d3ZU1IT0pCUUl3NzRydEtYWVZoU3dVWW0wa0ttVVRSejRjdG9yTXFNRzRleVc2OElUM1lsNUJFVF9GeEFyeEdfekp0NHFDRDZTWlVZRTZINnFWeFlmZHJ2SGNzSTVwalpSVjF2RGtSUzlSeFlxTWU2aC1IVWpQVkhRMkpkMDdQVWV5eEU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-b9797d13",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Popular VC Paul Graham credits Grok for contradicting Elon Musk's retweets, Tesla CEO replies: \u2018Take this - The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPb2h2YWthb2k0RVY2a01RdjlZeVE0U19zRUhRY3lHZXJ0cFJvdnM3clVDQjZ2eXBXNktpTk9NWjRWZHRMYURiX2Q4Nm42aHpQb2pZYjJBMUZjVUJQMGlhc0dlT1E5TThaVzJMd09NeDN0Qk51dzJBQ18yUkFrYmRycVBybVB5ZDlYMnV6d01HMk9aX0Q5a1EyM0JFcE5vNVYtUVNZX2Jxa1VISGpjTkhjZHlOV2ZnOVV1OV9yMnVpY2xFVHNyTTZRLVRrX2hqSHVMR0RiUDF3dmM3YXRxRHBDckpGM2s0bVcyMnlBYndncF9RbUljbkVWX3ItMENjV2dwb3U0eXlLd2RiYlI3TDhFQzJCdUtSUFNKSnp4LdIBogJBVV95cUxPMVB5UUZtUzhTQTRKYm9pNWlPWEZXM1p1VHk4TnNUSTJGQ1V2VVc5RUg2T3lxUGNKd0hxa2JHWS1STnVzeUdvMnlqSU5laEctZjRXYlRiRC04djJlMmNFa1JDM1kwYXB4X2Rtc3h1cEdmcGVOSUtrcFFoN2FwMUl4NkhRejBqcEw5NG1RM1J0amc1WmxRdEx6SWsxUklXa21sd25Pbl91S2hhbkM3WDFPdVNIWWRzdV96V1hjYllCYWpfaFFJOTJ4S3ZrT0htUHhSdmg1dE1CY3A4YzI1bXk1YXVuM0djcmJOZUdFeGlpSkZfZzdzTDJzYkU3WWhtc2hMRU1OQUxFUHJZeG80OHBRNXlXRnZnOG8zekpCSlJzbmVYdw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
