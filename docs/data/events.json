@@ -42800,6 +42800,114 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-de36cf5c",
+      "date": "2026-12-10",
+      "lab": "deepmind",
+      "dimension": "societal_impact",
+      "summary": "Gemini in Chrome can now automatically apply saved AI skills",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0887136d",
+      "date": "2026-12-10",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
+      "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-413d3ae5",
+      "date": "2026-12-10",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "Investing in San Francisco",
+      "source_url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c9f1a7cb",
+      "date": "2026-12-10",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "Additional privacy information for Australian users",
+      "source_url": "https://openai.com/policies/au-privacy-information",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0c72c34f",
+      "date": "2026-12-10",
+      "lab": "deepmind",
+      "dimension": "talent_governance",
+      "summary": "New updates to SynthID Detector",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source_name": "Google DeepMind Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-db017bdf",
+      "date": "2026-12-10",
+      "lab": "deepmind",
+      "dimension": "compute_chips",
+      "summary": "Grok vs Gemini: $6 vs $15 Output, 500K vs 1M Tokens - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzV2UUR0ZHlaT19lWXVEcXRlNHBoWmhiRk9ZSzU5Mkt2UC1YTkVSOVQyc2dzVWJydldxSXctTmV4ZlBpakdQR08tRlI1Rm8xMHlSN0kydVJPZ1BGWk9Ga2kyME02d1pDYUVVS0lqSnlTWnFZQ2VCeVJaYnVoODlnODJSQmdHWEM4ME9yQw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "tpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
