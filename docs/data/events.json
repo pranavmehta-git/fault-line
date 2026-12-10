@@ -42597,6 +42597,209 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-4acef9c6",
+      "date": "2026-12-09",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "OpenAI says ChatGPT has new interventions for conversations involving a \u2018risk of violence\u2019 to others",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source_name": "The Verge",
+      "impact": 1,
+      "checklist_items_affected": [
+        "F1",
+        "F2"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4a7c4020",
+      "date": "2026-12-09",
+      "lab": "openai",
+      "dimension": "talent_governance",
+      "summary": "A landmark report forecast AI doom by 2030. We checked if it\u2019s on track",
+      "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source_name": "MIT Technology Review",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f9e3b1c3",
+      "date": "2026-12-09",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source_name": "OpenAI Blog",
+      "impact": -1,
+      "checklist_items_affected": [
+        "F2"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-8bf9d3d6",
+      "date": "2026-12-09",
+      "lab": "deepmind",
+      "dimension": "compute_chips",
+      "summary": "Try your Google AI Ultra plan in eligible coding agents",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source_name": "Google DeepMind Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c64efb2a",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Muslim activist sues Elon Musk\u2019s xAI over deepfakes removing hijab - Al Jazeera",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORXh3bE1xYmt4aTI4NjI1Z2h1RDB4YlRnUDlRbjdSOUY1NGRQeU50Tk9zZmV5bHJCd0IyTlpXQk1wRzhfb196LTh0ME5vMVZDOEE4WXd3UHpXUVVzcGhHZFdtZFpMbGE4aXJ4M2o0WDJrdWRWcklMX2FTX0FJWHBNeEFzRFdWa25EbEdGclZVNmI5MHFscFNvV241c0RxdTdrYWtjS3NkN09ZYjZtaGo4WG9vOEYyc2vSAbwBQVVfeXFMT2pMOWdtdk91X3hjMm04RkxrZDBNMHVfTWNmWTN4cHZaWmFmSEY2SVZteEdlRjhRb2kwdWJFTE00SmZjU1BfLTRMQ28xNUVnYW9LcTE0WnA1WlZmeFlNd3F6b210SUROYzRtNXJ5eTh2cWFmSDEzb05MVmlnY3o5b0k5eVFYWDVRVkF6bmhiVzdMTjR0QXJwUHNHOGxVN1BRbnJtbWtTN2JwZ1Zyc2pLUVpNMV9jaFpGWGZ0c0c?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2ccd0f91",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "How to Control Privacy and Data Sharing Settings in xAI Grok - Online Tech Tips",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1p1T1QyN0JUWVp3VG5GWU1sNHkwZVBiR2c2NWNHVXVjaHF6ZXltSy1pQlFZRVVYMGtZMUdSa05LdmhuVEluUmVJNkl6MGgxM3Rqd0NfbU1LTGNCRzJIUkhCaFRuMDFDRGNYRkU0SVZNakRFX21VdjQwbTZzbzRaU09GYThXdzl2Y1Q1RGtPUXQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c02c8e28",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Tesla Adds Grok to Intel Model 3 and Model Y; Requests Run on xAI Cloud Servers, Not Car Chips - Tech Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdUxwcXVDVkc5UjVKcWUzXzgtWWg2RGNwN1Qxc0NJOTJYWkx2LUMzN1BOZFhhX3Rfb0ZpUVJTbFpKMW5WaHZPaUxIRXdDeWRJTEh2cTEtanJzZXg5ZGw4QUFnTTlDcVdydFBaMEthbDFVc1pSY2l0RWxhSlBmS1VmbVNOM3RUZnA1bV9zZEJoRFBCeXp6VV9reFBjczFBRFA2OWM1a1p6Y1Nyc04xaWRqbzBkUWZIWmRsNkNFR3JicGRkelhDcHc2ZVNhdzJNaUplaExZ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-718e47fe",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok Copyright Lawsuit: New York Times Sues SpaceX AI Unit Over Paywalled Articles, Stripped Notices - Tech Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYUlWdVlYQ2NsdHY1Z1ctaWJ4X2ZGdWhfQWJZbUVKZi1za3VBU1ozRmdrUVQxMjJuanZTcS04aUMxblpIUTl6Z0N4dlV6WWxUMXhmak1PSWJ6eTJDbzVJUDBsYWlFVHdjbFpHcG5rTnRuVjVQd0hpNnBJT2ZjZ0pJTDJLWU9OT29zSnIzV21fLXNWaVJXVXRVdXh2Nk1UZ1pxZndhT2RjUmNaV3BuX293Z29XLXRIUi13dlpHYTZTdjFKRVFjaW5qLTBNcDlONlk1Q05NS2EzcUctOUVqcldjVTN6TFpORnR5?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-aa63e8f4",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "New York Times sues Musk's SpaceXSI over Grok's use of copyrighted articles - CEO Economy",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNekNrUHhpd1pEdC12bURsanQtcno0ekRGcHdNZE9FRTdqbHpjQkRtUS1aNnhsVlIxbk1sY2ZabnB0eVN1bi15WHV6cFJQejFmSV9vQTRQUmZFRnRGd1JvUmdkTTFJemg1Uk83N1Rta3VJeDBCaGlyQ0lwSUdmWmZFcmNvVmZyV25pa09BNUdVQ09KYTYwTHhQOUNvWm5nS0xreUtF?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-cf69badf",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "The New York Times sues Elon Musk's SpaceXSI over alleged copyright infringement by Grok - Storyboard18",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb0xjUXQ4aHpvSHZzMXVqT0VWb1l2QlN4Y2ZyQ2kxOWk4NWJoekxVdU1QY2ZYbU5JQndLdGprdmdvTUItaFNPenBkbHBFMkRtb2ZHV2pvZ3pWU0JxclZQOV9abHZnX0czTVRJcWl6REpxRzN0RU5RYXZ2bElnN0Y3Vkh2YmUwRmFiVHRhT3pTck0xdDUtRzFmYzJva2twcGt5bk1wV1Z2ZkFRSUxkd0JWcEgtbUFTZDBZUXFHajlrazVpeU9ZNEZSbExqM1hsMDlranJkYTVJMNIB3AFBVV95cUxQX2dlc0MtUWpxZUNVYVNJbTQ4YkRJQlh6SnVwQ25scnEyODNET3lUTl80SC03WGZLT1hLUGdibHJSZlp1R1F2LXRVekFXR2VmSlVjbnRLazVKZUdMbWRDQ3lHOXgtRW5ab1QyM05ORFAwSmxmNWJNZFR4NngtYWR2VzBJdUhzVjBRZzNBdUExTlZrazJkMm1zOVBneHBRWjZzS3BweGhUV1hUb2dycXRsdW5zWnB2aDJXMW5wVFVmamh4WUI1enhGcEVsTU1CcG82MEZYU1BwdXFvVWoy?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-3c2dcac7",
+      "date": "2026-12-09",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "The New York Times filed lawsuit against Musk's company over use of millions of articles to train Grok - ukranews",
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQmZnWnUweUhrSXBObV9SSFh0bG0yVklHSFpFTHQ4ZUpqdkRWYW5mWmpTWmRIU2o5QnQ3S1hHaUpsamd2b1JmMmRJVDU5bEo2YmpBSGpvcTkyTE0tNU9kMllnNmFSaXhWQVF2UFlEN0lneWhZQmw2MDRRNDhGT0xYbUZORC1ZcGo0OUxNY0VKdHlRcnlFMXdZenNuZEZHNU9LREEwbTNfTGoyQTRsd1hxSVQ4SVh6RHU1SjdIZ1pSdjExWDJfRkhOOXBmYm9Zd9IB1AFBVV95cUxNcXNPdUp2dkZHODBqb0NjVzF0TkVpamx0VmxUOWFMQnhaOHNrOTc3UnRFc05EcWpSVlhIdjhSczlEWGdncms3ektTRFpTdHhKT0NGTjFIcEZ1N1dLVzZzU0dxODU0cWN1ZzhUdUUxdzNZZjJsemppVHFUcHZxUDBOV3R3VHBHXzZ5Q3VuOFhQam9lVjJ6S3RDN0YxTGNEMVNza3o1NmRQRFJGZkgxY2ZfQUh4YVNrSFU1bHBCemxiQ3ZxOGl2UUIzb3NjTm5rVFZhVFdtMw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
