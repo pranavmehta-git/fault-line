@@ -42908,6 +42908,42 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-ce4c31b9",
+      "date": "2026-12-10",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e58e4d14",
+      "date": "2026-12-11",
+      "lab": "anthropic",
+      "dimension": "talent_governance",
+      "summary": "\u2018Almost all important scientific discoveries will involve AI\u2019: Anthropic co-founder on what\u2019s coming",
+      "source_url": "https://www.nature.com/articles/d41586-026-04061-4",
+      "source_name": "Nature News",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
