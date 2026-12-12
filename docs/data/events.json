@@ -42944,6 +42944,64 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-42fd198d",
+      "date": "2026-12-11",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0812033e",
+      "date": "2026-12-11",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Broadcom Soars 9% in Chip Rebound as Analyst Eyes Mystery Customer: \u201cPerhaps the Fifth Is xAI\u201d - TIKR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQzNTeldSUE50SVdzZjdiX3FRQ2IzRU9lbGh1aWhRbjBSV3VYLWN4UjJ2VWRaR2NVUVF2dTlUeVRqU2FhT3pXN20yeFlzcE5ycGQ4MzUxTG5yeVBnNzVweFJfaDFveWU1alJYUWFQYkt1YVNhSWRwbXQwaUJ5SW5GYmNqRWRSOTVFeXViamNUc092aWp2ZDludUpWaDNINHJnSmFzOUdUcjNGczFSVXozM1pjUGw1X0U?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-59053dc0",
+      "date": "2026-12-11",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk says Grok Build cut AMD\u2019s GPU diagnostic tool development time to about a week - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4SXR4OGdOcEJOWVdBdlBVeWlPU293YjRLTFVhbGwwM3NTWlgya3ZZOGNuMFRLX2xWVHl4SkdFc3JqSzVYcHF5S0U5d0xaR05BMGIyeTFna0hjdkR0aDFUcGp3elVHQ2xzUjdoTnBoMzU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
