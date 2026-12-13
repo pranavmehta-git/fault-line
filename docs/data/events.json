@@ -43002,6 +43002,62 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-fe680ea2",
+      "date": "2026-12-12",
+      "lab": "openai",
+      "dimension": "policy",
+      "summary": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_name": "TechCrunch AI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "C2"
+      ],
+      "confidence": "high",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-eac83dae",
+      "date": "2026-12-12",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "OpenAI reportedly sees major revenue slowdown",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "D1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ff52e096",
+      "date": "2026-12-12",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So - 24/7 Wall St.",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQal9yTXk0NWprc1lUQk1Ga1Nvb2xncGhnU2xZemJwaEJibXJVSkRya2RkaXZiWEFPXzhMTUp5OWJiMy1QYW1MMGtIaDlfdWV6WHJkQWliQUpvUTZxMWY1bUJ5UlVNcmU5bHZIREt1d2xXdTJuRzN3SFI3Y0R5VzJGcHNaME5yT25iOTRvcmNLZFhKUGFqNG1idFdldXJvU2xUSFFIRVlKTXJRMHVR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
