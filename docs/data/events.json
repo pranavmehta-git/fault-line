@@ -43058,6 +43058,96 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-21b5956e",
+      "date": "2026-12-12",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So - The Globe and Mail",
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcEQ2SEo5b2JKTkhmNDV3Y3hNc2ZPbGNPUWowM2xxanJjTllGOWRvTlVYb29YdFVXMWZUazhpaXZyOUVHNTczV0R6Z2Q1b2s5YXdndnhSLVJNN0xqYTdMZWtkd3ppeUl2ZVlINndEU2Q0MURaaGJEVFhEOE1SZGY2R2NpV1Btejg2a3RDVVJZT2M1anpINGM2RHNEdFVoVXVwR2lxUWlJY1MtS2owWmZoMExyWk1IanZ2TzJJRFVJZTFXWEdUU1F1WWxGNlZDVEp1VTNSZUxjV2dlU3NtcUVHQUhUeFg?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-03db6471",
+      "date": "2026-12-13",
+      "lab": "anthropic",
+      "dimension": "policy",
+      "summary": "Claude users\u2019 biggest request is AI safety",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-65e50c10",
+      "date": "2026-12-13",
+      "lab": "xai",
+      "dimension": "resilience",
+      "summary": "Cursor Alternatives: 5 Picks, $0 to $200 After Grok Build - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSC01c1VBbHlpeHZMMUZkQS1ZRml3SDVkYUh2ZkdmTk0yVUtuSF9RQjZCRWpZTm9QME5DVmVLdkF1N2JsNFhGTUxmdG0yNi1admJLSG52UklFM2RlUkdaczhBSXhpcVAwb05oWTdZUHhyd3FBeFRUeUMxb09jRVJodjdR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "E1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e2ec2ef2",
+      "date": "2026-12-13",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Broadcom\u2019s Mystery AI Chip Customer: \u201cPerhaps the Fifth Is xAI,\u201d per Susquehanna. That\u2019s a Warning for Nvidia - TIKR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ed25a28a",
+      "date": "2026-12-13",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "Standalone chatbots like Grok face UK Online Safety Act duties - PPC Land",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVBqaE9hVi12dFpGOVNPVmRwSVZNYzVLWUZNYkE0THpWQWxOakt5QmxWb1R6NUVzY0w5VzlUejRZSjFwYVd1YzNJQ3RTMVNqemV2d2V1U2FMVkxTZGNPeFg2WWR0NmFCZWR0aHphMnBCaDJkb2dqVF8tOEF1amZkNWlHbjA2M2s?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

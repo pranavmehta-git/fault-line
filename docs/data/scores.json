@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T03:39:52Z",
+  "last_updated": "2026-12-13T20:42:57Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -448,8 +448,8 @@
           }
         }
       },
-      "events_count": 271,
-      "last_event_date": "2026-12-11",
+      "events_count": 272,
+      "last_event_date": "2026-12-13",
       "top_drivers": [
         {
           "item": "G1",
@@ -478,15 +478,15 @@
       "total_score": 2.6,
       "breakdown": {
         "compute_chips": {
-          "score": 0.47,
+          "score": 0.48,
           "max": 2,
           "items_triggered": [
             "A1"
           ],
           "items": {
             "A1": {
-              "intensity": 0.473,
-              "evidence": 0.898,
+              "intensity": 0.483,
+              "evidence": 0.934,
               "corroborating_sources": 3
             },
             "A2": {
@@ -596,15 +596,15 @@
           }
         },
         "resilience": {
-          "score": 0.29,
+          "score": 0.32,
           "max": 2,
           "items_triggered": [
             "E1"
           ],
           "items": {
             "E1": {
-              "intensity": 0.288,
-              "evidence": 0.405,
+              "intensity": 0.323,
+              "evidence": 0.478,
               "corroborating_sources": 2
             },
             "E2": {
@@ -615,8 +615,8 @@
           }
         }
       },
-      "events_count": 987,
-      "last_event_date": "2026-12-12",
+      "events_count": 991,
+      "last_event_date": "2026-12-13",
       "top_drivers": [
         {
           "item": "B1",
@@ -633,7 +633,7 @@
         {
           "item": "A1",
           "dimension": "compute_chips",
-          "intensity": 0.473,
+          "intensity": 0.483,
           "corroborating_sources": 3
         }
       ],
