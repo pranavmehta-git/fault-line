@@ -43076,6 +43076,22 @@
       "historical": false
     },
     {
+      "id": "evt-e415acf4",
+      "date": "2026-12-12",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So - The Globe and Mail",
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa0Eyb3JIV09SUm9yRlp1cFUtU1JYdGgtNVFtbW85eHg4UVVYTnUxNmU3RVNCNnFuYndWVjI4d2xoNl83NU9odFJab2l3aU13MUpMcVNncWVtclJ2a21uck9MRUU5M2FodUJ6cUVnOUFoMkZYTi01LU13WGtBRnEyanNVSnBtRVpjY1JGVGlQRUxEbWo1c3lteDZad1JSQkdUelZZWFFnYU40ZHRUYXN0aTQzN25lWmx3R0NPbnJ5UVVUem1jM01IakNKNFU1WVR5SzlQa3BLbFRqNWxGazJ0eGpiVQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-03db6471",
       "date": "2026-12-13",
       "lab": "anthropic",
@@ -43145,6 +43161,24 @@
       "tags": [
         "safety"
       ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0d5c97f7",
+      "date": "2026-12-14",
+      "lab": "xai",
+      "dimension": "resilience",
+      "summary": "XAI Floating Rate & Alternative Income Trust To Go Ex-Dividend On December 15th, 2026 With 0.225 USD Dividend Per Share - \u5bcc\u9014\u725b\u725b",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzBPSDNXVExZRHhiWXlDOXMwcDEtdW9fZGdRSG5TUEJQTW9FWFlEQTBKVElHdDl6WWo3RFlrX3hZNjZWM3c0b1BOQkJiSjh3QndXX3U2NHJOdHVWVWpNOUZmOXJKbGgyZWlVVkRBZnA5N1kyMHExU1Zza3ZrRm1RTnNiWTRlUGdUZm1UNXdxTWptbkUtemJjS3dhSlVrdlNTV19DZk13?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "E1"
+      ],
+      "confidence": "low",
+      "tags": [],
       "source_type": "news",
       "auto_classified": true,
       "historical": false
