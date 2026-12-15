@@ -43166,6 +43166,24 @@
       "historical": false
     },
     {
+      "id": "evt-62794cf0",
+      "date": "2026-12-13",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Grok Bot Now Shows Your Spending in a New Dashboard - TeslaNorth.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVBCRHN4cGNQSU1neXB0SVViVnY5ejUtUkNSYjA2dC05U0VhZ1E5S2sydzRLMUZsQ1VDWDNJcU93ZnBIaDFaSHhXY1I4SXZnV0UtNHdldjBxMW1ka2hjRzRicXM3RlVoR21VVzl4QmdXV1BHWThpc29fRkZicThuX1dtZ0ZkVHhXN0cw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-0d5c97f7",
       "date": "2026-12-14",
       "lab": "xai",
@@ -43179,6 +43197,188 @@
       ],
       "confidence": "low",
       "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0851184f",
+      "date": "2026-12-14",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "OpenAI\u2019s Skydive offers high-speed voice-controlled computer use",
+      "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-215a7426",
+      "date": "2026-12-14",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-538cdd53",
+      "date": "2026-12-14",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "\u2018Alien genius\u2019: OpenAI\u2019s latest maths claims stun researchers",
+      "source_url": "https://www.nature.com/articles/d41586-026-04079-8",
+      "source_name": "Nature News",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-03d7bb00",
+      "date": "2026-12-14",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c656c267",
+      "date": "2026-12-14",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Federal Panel of Judges Centralizes Nationwide Grok AI Sexual Exploitation Lawsuits in Arkansas Following Potts Law Firm's Motion - PR Newswire",
+      "source_url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcXp0c2xtei1Oc2FoUkM0TzdOZHVLRlRLSENxamtPWEVqYUVkUWVCRkx6ZFFpY2VsbEp4ZXRMSzJ5cG5ZZmhUWV9Mbm1tVjQ3MGpZaVBuUHh3M0dnQmNLeV9LY3E0RlNKT0QyS1NhOFZETlhsR3EzaWM1dnJ2UmUxTm1MbDZJZkQzeEhkenNHVjRHblpXRkVjOURlMmlaT2szc2dHYkxxOVZVdzBPc3RnMU03bTJEN0FTVVdkRTJZY25MYmU2cjZhN0JpT2l5X045cVNDbzA1bEpDVU1GaEN5bndReGUybEVTTTQ4VDJ3Rnl3em90TWhTeXJmSlpoQmFaQ182T1UwMm1ndGN6X203bk1n?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-54973f30",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceX Grok Lawsuits: 20 Cases Go to Arkansas - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3ZvWE1Pa29UVEVsaTdhQlN3ODZYLVpsTTRCbmNVaFRLNFVkTVdtcHRMZ0tnSlJEVVhKWWtYNlB4dF9PSHNUVV9zVUR6VUFLSTNsSzJUeDJRMmUxazRHcGdqM2ZJLVY2bUp6aU1ZMnBPQ3FUNzAxMWxsWjYxVmtLQWI4WjBxU280NXl0RQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-dd973402",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Federal panel consolidates 20 Grok image lawsuits against SpaceX in Arkansas - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQWTdGTEJ0RDdLdVZRLTIyTE16MjVDd19ybEN6OXNVOFVZQXBZUTRteTJQa3ZjM1hpVmcwM1RZMHo4RVBnbEU2TjhWeUJZNF92U2lrRmNZekRCZUV2cVB5NzBlQXZxUVM3QUphVDBFbURGd09vMml1S3Fn?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e5aa9cf6",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Key facts: SpaceX revenue up 161%; Grok suits consolidated; county approves planned campus - TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR05lS2oyTXB2dXpOeFpZTFJodEVSbDZma2FXc005MWhsS0RtYl9VN3RUV1pfRFkxU1AzdFVXX3ZfQ2ljN0ZjSk5ZOHJMbDduZ0F2S0hRWGpsRFh0NlRNLXRYMlozX3ZlUlR6X1RzTy1tNVZrQk4zc0xrOG9MMXhnU0JORmd2c3pKWm1qcnA1eEsyQTIybDVfbEdCY0lMQi14LVpZMHhWclhTZkZKemVJZTJZZENNbFRlNzB0cDk1STZHUG8xMDB6NDMwVGp0Mml6T1JxcVAyOXBjamZzT3lFTWZB?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4443b291",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceX Faces 20 Lawsuits Over Alleged Sexual Images Generated by Grok AI; US Court Orders Consolidated Hearing - The 420.in",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX0I1N0dHQVZnQ083N3VDanVZaVZlTmZkOFZfN3R0bTR1YmhrRnpyTngwLUwwZnBxeHpNLVVOb3VBQ3Z1M05aNXp6VFBFZHBRUDZKTlltQURDVG9wbXo1X0EtaV9MOVBtOTZEZ2hzcHhYakhGQjFSdjY0cVpxZWdzTkl0Zjd0M3MxaTgtOWpCMHd2VFEzQjh6M2F5eW5tMGJzRzlCVnBnQnhmRG1XWUEwNXRJQS1aMHEzLXJxN0kwblIwWmo3MnpV?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f3dc2c05",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "20 Grok Sexual-Image Lawsuits Go to One Judge in Arkansas - FourWeekMBA",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmtqQ01uS2RHNmxzcTFhSnVUcjdBc1lSNEJtSGdSbnc2dXoyZVNtUlBqVDlFNjlxeHd6Ti1mOHF4ZUJQck9sWmdEeGhFZEF1NGJTMWNVcDduYzBYY0xqQ2NOcGVoMVpIbDFTcTdQeTN3NUp5SklyNGo0OFVVSXZsekN6VjEybF9OSnJjWldR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
       "source_type": "news",
       "auto_classified": true,
       "historical": false
