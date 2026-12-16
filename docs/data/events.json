@@ -43382,6 +43382,155 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-17636758",
+      "date": "2026-12-15",
+      "lab": "openai",
+      "dimension": "policy",
+      "summary": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
+      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "valuation",
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-6940e787",
+      "date": "2026-12-15",
+      "lab": "deepmind",
+      "dimension": "compute_chips",
+      "summary": "Gemini\u2019s computer use is now free on Mac",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4a7cbc66",
+      "date": "2026-12-15",
+      "lab": "openai",
+      "dimension": "cloud",
+      "summary": "Dynamic Weird Machine Programming",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-5e08e17b",
+      "date": "2026-12-15",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "AI use is accelerating. So is the gap between companies.",
+      "source_url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-559f97d0",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "US Court Consolidates 20 Lawsuits Against SpaceX Over Grok AI-Generated Sexual Images - Tekedia",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU0xmVXFlWDVaSFhBYXhaTGpPTUVvQmlHOXMteWZVSUtBTWZhMnBMNDc4MTZsLXQtNm1lVE81ZmdTTEduX2RuQnZCaFBwTTloLWdwcG51OUVtcVI2YnhlTzU3Q25wMGZvNWNxQUN0MHdDeHFOdEFpeU5pZFZVUGMzREozV1IzOGNMS1l5ME55UWRmTHA1ZUNRcXpGcWRRTmQ5YXBVTnNMTDVOR09lS29R?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-786802f0",
+      "date": "2026-12-15",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceX Faces Lawsuits Over Claims Grok Generated Child Sexual Abuse Images - Yahoo",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORE4xMnhHWEE4YVVUZXVVVTFzeGtjeHp1dUtnSFlzX3FwRUJYTGdaTFh2TFFuZnhMNnJuTE9wT29Zc3lHZEd1SXJhSTYzSlExZkxXVlhBNm9hcVFtYm5vYzdLT0l3N04xT2dWcFctaldwUzNrUmRrcjl0b0JCWjlRTXhNTnZabG1MVmc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-7c1d9787",
+      "date": "2026-12-16",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok AI sexual exploitation lawsuits consolidated in Western District of Arkansas - KATV",
+      "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSEt1bFRqMWl5eVBsSUZZeGVGS21BUXVXV24wZFdSU21kQ2xzVXJka3JYV0ZaZ096MC1vWVpoMHA5Wlh3cFdFNjJTY3hJZjkwdi16c1BBZUxOeUVQelhPNElEbVpMSmwtY3c1eWtzQnVmMjdRTlFqMWlTZ3E5SWFUa3RPZXNqZi1HNllDOFpqc3JmampoYXAzeXdXMndvdEtEalUxNUVHODBfX1FEY1lDRTNHZWFWcklGd2NuaVp5bENzeHNWWk5YSkZrc0R2aVJtbEdydkEtZzlCMU5wUFlkR3R2R0NwNlRuOFQ3VFRxWDZHaEFLQjNNNnkyZGNOWTVzT3AwUEVwRUhFbUxsMzVnNHM4dTd5OXc2Q2pPSVlTcFJFWUhWU2ZyeGt1enRNb3BNZEE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-557ea3f7",
+      "date": "2026-12-16",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Chinese PhD Student Bypassed Grok AI Safeguards To Make 1,141 Porn Deepfakes of Lab Colleagues in Seoul - International Business Times UK",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORzVWX2cwWHcxcm51anhOaWlEZ0dlQVEzQkRGZVJTSzZWUkI3RGJub3BNUURkcmFnbXh5R3A0UVZmRkFmcEZmR1c1YldSMUpXSVB4SGNtTk9ZbHhtX3ZMdzJldnl2NDdwTjNrUWU1MzM3ajUtN184UXFBakdGeDBiaXVrcThUdmdwWHZ1bE5n?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
