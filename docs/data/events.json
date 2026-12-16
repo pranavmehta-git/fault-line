@@ -43552,6 +43552,44 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-2b4f2199",
+      "date": "2026-12-16",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Federal panel consolidates 20 Grok CSAM lawsuits against SpaceX Super Intelligence - RuntimeWire",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVBIbHF6SDd2dU02anBCdnRxejdUQ292UnIyRm1qMFJxd2VGcUdycENGc05Ea0dKZXBOZTBpOG15aHAyaEk4TzJaS3ZPU3hxajFkdVlzNXlXMGRSanZmU1I2YmluWUV4ZFJuWEtrY01wY1RhVEEtTzRxanI1YmxnZnRNeU9LNGpRMzJic0ZoTWpTVmdielhvaGR6S2tzVU9tVThr?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-45d4bf81",
+      "date": "2026-12-16",
+      "lab": "deepmind",
+      "dimension": "talent_governance",
+      "summary": "Gemini Live 1 vs Grok Voice 3.0: Leaderboards Disagree - OrcaRouter",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NWEprM2pfOC1NUHFBUVE0NGUtNUlnQk5lcnVCUXpzNmJUUS13ZDZLLUFDUWp6eXdJLTg0dXhLSks0WTUyb0xtQjQ3R1AxdTNXUnlTczI1Q2g2RmgzOFdudGdhR2hueDRPb0FlaG90dw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
