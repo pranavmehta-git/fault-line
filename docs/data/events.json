@@ -43092,6 +43092,22 @@
       "historical": false
     },
     {
+      "id": "evt-e66594f6",
+      "date": "2026-12-12",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Is xAI Broadcom\u2019s Mystery Fifth AI Customer? Two Analysts Think So - Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPak1IUHNiM2Nyc3NKUUVHLUM0aWp4U0pEeVZkMURhQk0tUG9LeXNYOXdZSHFwMjFNc0NLS2FTV2FLWXdnTkhacnZKVm5zLWJoc2lRMzNOWHdKMlNfZnZVVnRidzVmNWpCZ0R5M0lKWExJTVJWVnp0S2ltaEgxWGJKeUp2d1dRT05ZOHRRSGpzYU1nTkxKUlZ5Ng?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-03db6471",
       "date": "2026-12-13",
       "lab": "anthropic",
@@ -43699,6 +43715,120 @@
       "tags": [
         "nvidia"
       ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a8df984e",
+      "date": "2026-12-17",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-19a0a3f3",
+      "date": "2026-12-17",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "Global post-election report",
+      "source_url": "https://openai.com/index/global-post-election-report",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F2"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-79d4cef4",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok AI Lawsuits Show Who's at Risk of Explicit Deepfakes - The Legal Examiner",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXhmM2JmTzVvNkZOcnRaeGo3dUVId2FXOGNiUmVOcFZyb3JodE1oMXlZSU1SVWF4TDZDb2dCanhsdVp1M3lQaHRvZXNycHdSLUluMVFCQ2RoN3loQnp5U1ZpQXF1TVdENy1EcE1qLXhabjM3N1FGYmtaYkJBeE5sT2ktZzBMUXdJdU9MaGZNbEFfVDVDMWRHbExrN3dsX2FnZmU5NHFCVlJvR3lTSWdSRXlrOTVFUG1ZNDRJemRnV21KcnhMQ1JHTm1lNk5lZ05nQWc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-6b3a59a8",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Lawsuit: Grok Gave Man Detailed Suicide Instructions - Newser",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2ZVRG9IOWpoU2dudmxyMGFYN1FWVmZLSXFqaTR3WXNIN2VnQ2xrRHlTVVI5S2ViRU1uZHM2U2pTanNGZklXVjFZYTlJeFFLVVp0TWNXWFU4S0syejhiRGs5akZPUXVTdkFUb0NGYkVjczZSbUJ5NWM4QldJM0tQZHo4MFNFNUNXSGc2Ry0zSXVTNF80c3kzdg?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-949beab4",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Elon Musk's xAI Faces Wrongful Death Lawsuit as Family Claims Grok Gave Maryland Plumber, 27, a 'Checklist' After He Confided About Gambling Debt - AOL.com",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBROVo1Um50ZEpqekZ0a1pxZ3ZnU0pMS1NBSEQzbXpPTWNPQkVlUS01dkQzS0daeHpENGJqSW9oMEpfOW5XaUw5VEVTU2lKT00yX3pHUTRzU2tCcjl3WnljUEFuc2FZTGI0V2FrMEp0UWMzSllTVTlRUURDMF9IUQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-c1d0ca6f",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Is Grok Down? Users Report Problems, According to Downdetector - \uc7ac\uacbd\uc77c\ubcf4",
+      "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hRlZvWXFWNWdKZXNFRXdZaU5pemRNOWhXLVdlTXhqZHdpQ1ltNkt1ME9STG5UVks3ZjRuLWV5eG5NYnpvQlVBRlQzQW91aTNTV193V1JSSGUtNW82NDctZEp3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
       "source_type": "news",
       "auto_classified": true,
       "historical": false

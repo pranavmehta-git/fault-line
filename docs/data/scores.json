@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T12:11:00Z",
+  "last_updated": "2026-12-17T21:40:38Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -20,7 +20,7 @@
     "index": 4.8,
     "components": {
       "average_lab_fragility": {
-        "value": 0.28,
+        "value": 0.282,
         "weight": 0.35,
         "description": "Mean fragility score across labs (0-1)."
       },
@@ -138,7 +138,7 @@
   "scores": [
     {
       "lab_id": "openai",
-      "total_score": 5.0,
+      "total_score": 5.1,
       "breakdown": {
         "compute_chips": {
           "score": 0.72,
@@ -220,7 +220,7 @@
           }
         },
         "societal_impact": {
-          "score": 1.1,
+          "score": 1.13,
           "max": 2,
           "items_triggered": [
             "F1",
@@ -233,8 +233,8 @@
               "corroborating_sources": 6
             },
             "F2": {
-              "intensity": 0.508,
-              "evidence": 1.032,
+              "intensity": 0.533,
+              "evidence": 1.14,
               "corroborating_sources": 5
             }
           }
@@ -280,7 +280,7 @@
           }
         }
       },
-      "events_count": 891,
+      "events_count": 893,
       "last_event_date": "2026-12-17",
       "top_drivers": [
         {
@@ -575,7 +575,7 @@
           }
         },
         "talent_governance": {
-          "score": 0.6,
+          "score": 0.61,
           "max": 2,
           "items_triggered": [
             "G1",
@@ -583,8 +583,8 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.283,
-              "evidence": 0.395,
+              "intensity": 0.292,
+              "evidence": 0.413,
               "corroborating_sources": 2
             },
             "G2": {
@@ -614,7 +614,7 @@
           }
         }
       },
-      "events_count": 1009,
+      "events_count": 1014,
       "last_event_date": "2026-12-17",
       "top_drivers": [
         {
