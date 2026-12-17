@@ -43628,6 +43628,80 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-0d21df48",
+      "date": "2026-12-17",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "PerfectTed is making AI everyone\u2019s advantage",
+      "source_url": "https://openai.com/business/customer-stories/perfectted",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f99c2c25",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "GPT-6.3 Astra vs Grok 4.5: the scoreboard is blank - OrcaRouter",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HeWszeUU3cTVPaldZUXJDaEhfYTBsMFZFMV9CRGczUWgtRGNFNGVZOE9xWl9LNExyZ0llSEtteVJwYWV0eG1QcDFfblRmQU9DSlF2UGx4ZHlwQklWZkEteHJwVUFwYlU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d9697d68",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Grok's Deepfake Crisis Was Built Into the Product, Not Added by Its Users - Vocal",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbzRGakNqNlp2dXpPeGZpU1BvaE9SZE81emNua21zVEtrVm9xOWd2ZzRrYm9EVVFJWmV6SUdKRXprVjVlZ1M3NHFDZUEtLU9PUVhKM0J1T005WEVDUV9jMm84d2xETlpLLXNHeEcwdVVIbTdUaVp2UEJFekxfTDJNcC13bkZWUURCUldwVTVxQUNuWS12SlBQZnV3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0d1d5c59",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Tesla Shareholders Allege Musk Diverted $500 Million of Nvidia Chips to X and xAI. Now SpaceX Has an AI Unit That Brought In $7.56 Billion in the Third Quarter - Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRW95T2l2ejNha00tX2N1ZkF0RTBPeVdmblVxZVM4czBHVzlIdGdsd0dKWmpfVl9TbXhpNXRKUm1XTXZuS0VCejZoQUx2MHAxdm84ZFhsZk1iZlNPRVpVeUVnUlFHNGt3VGFud19oVEo4M25jRGdNWktnUkIyb2pVanFiR3l1RlhmaVVKUE9pWG5iOFh0WnM0dm9QdThRM215Q2h0S2JR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

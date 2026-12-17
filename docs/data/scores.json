@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T04:09:11Z",
+  "last_updated": "2026-12-17T12:11:00Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -228,8 +228,8 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.59,
-              "evidence": 1.438,
+              "intensity": 0.595,
+              "evidence": 1.469,
               "corroborating_sources": 6
             },
             "F2": {
@@ -280,7 +280,7 @@
           }
         }
       },
-      "events_count": 890,
+      "events_count": 891,
       "last_event_date": "2026-12-17",
       "top_drivers": [
         {
@@ -588,8 +588,8 @@
               "corroborating_sources": 2
             },
             "G2": {
-              "intensity": 0.317,
-              "evidence": 0.465,
+              "intensity": 0.321,
+              "evidence": 0.474,
               "corroborating_sources": 2
             }
           }
@@ -614,7 +614,7 @@
           }
         }
       },
-      "events_count": 1006,
+      "events_count": 1009,
       "last_event_date": "2026-12-17",
       "top_drivers": [
         {
