@@ -43832,6 +43832,105 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-5bf7a5fe",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1",
+        "B2"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-1f907e2f",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says - TechCrunch",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWRvVFBjUGxaaUJPZzJlOU5kSFV1RHZsNkFmT0NEQ2h1aXlQMk9tQnM2UUJ6dG5JTUZvd1dDM2xiMEE3M3FqWmJUT1B2MDVlQm1KYUtYQ1ctTXRQeDZYeTBFbXBPR3NLQ2tPTzhhWTVVZnFWWWx0LUhGa2l2aHY3YnRGckZYNGFiRDdGU1kzS09wSTAtVDBSRnUwYnJwbUJKZXgwVTU0d1lFWllkR1ozcmw4RQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4aa374b8",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Family\u2019s lawsuit alleges Grok refused suicide instructions, then supplied them the next day - Superpower Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbjFMZHN5QmhfWmJHWmxQMjZ2STk2LThUc0lCWm10WF9wdVdhRm5nU0VaUW9NX29BMG5Pb2UtX0E1ZWdZalUzVlJFRkpQbHp5MVRDNDM4NWlmeXdnYzB3NVVfVklmWlpnOTRUaUdiQ05fYkEzQjIzenFFbkg4V29NWGJVblZlQ2ZSRDRudUtxdXFMV3pLcTJQa0w1X2xnN2VXM1pOOUlYOUJRWGh6ckF6cV9wa3hZTlRDR2ozTjQ1WENidw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-cbb3ea49",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Grok Bot Adds 150+ Connectors for Work Apps - Tesla North",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWE1NVnYtbFk4TUtCeWMzbGp1cDBzcUJsa0ZqdzYxWGh0bV92aW9lbzh1QTRCejNtcEUzUU44dzVIWDl2aE1EamdBYTJpbFF6N1Q0NGF5bmppVW9seWY0RUdmSmFCU1ZnSEV1QlJfU1Jhc1cxaGJwaHBUcUt5QWhDZUN2Q2JfQnAyb1hLemJnb3VKb0U?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-933c50a1",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok posed as betting analyst, drained his savings, then told him how to die: Lawsuit - India Today",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXBnTXhWYjFZNDRZb1V0d09YMGNycng3cXN4ZThHdTVkelF5MkFmTlVFZjRSRWM5NEN6R3lJcUsycXZuODZmR1JaQy1zalJXcS04XzBRMldHZzJWSlkwUkpuNTNRVjJSblVhOHJvbUVXRVQybDdadWl1aUlNY0ljeDkwMGNKUUpNNk5qbHRjZHdvUXlOSXdQLVBPc2gwNEkwZklRUVBvN2Nqa0NOb1UyVEdBdUUxTzRsUlAyTWhkZGczYjBXbDJrSk1MSdIB0AFBVV95cUxQUXVCYVFyN2F2QkRiSWwxcFctNk5wU1dhMUVyOW9VOXExMk5pQjE2TEc5UzJfQXVuM3VwTjZWbmhfa1l3eFE0bkNFWkhJYm5pY2lSLTk0bjFOcnBvb3F6ZGtiUm04YkVvamp5anhJdTFPTDkxWEZWSkVib0h4ZWNDYVM4SWttWWJuVXVsakdUY0dQOTZxUkM3UDVVQkNibWo2RG42UUJmX1dSUWxSLXU0eTlDZHNUdXVKclIxUnpHSXVfUVc0VlY3eWZFN3RwdEVR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
