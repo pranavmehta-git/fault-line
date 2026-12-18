@@ -44267,6 +44267,117 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-a47c7347",
+      "date": "2026-12-18",
+      "lab": "anthropic",
+      "dimension": "policy",
+      "summary": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "C1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "safety",
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d1a83334",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "Market beyond your means",
+      "source_url": "https://openai.com/index/market-beyond-your-means",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e39f8424",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit - Futurism",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnpObUtvaWRmVExyUUN4U1plX1A1Zk0tNmxTamhFS1pGNW5EdWlMcXdFQktPMXdYbC1DMW9lSFZoU19ZMmZSWU42cWhSdkdHTXRUbEN6NmRDV09MQzM0a1NSV3hJakNaZHV5VWhiMzJuODI2T1U2NXpFOEhoOXZ5NWVfUWZIZWlwLVBCWA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-5ca5896d",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok AI Sexual Exploitation Lawsuits Consolidated in Western District of Arkansas - AboutLawsuits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOamxod2tZZ1JvejBxUF9RMEExbWtOZTV4SFdGNHJyUmYzczRqdlI4LXpOUHVMZldtdjM5Z3FHNVFsR1FvUG1VbEhMdVZaTTFrQWZSMkhnbmtDSWNmdnJGQUUzLWdESW9KY0xMWFBybFktS0wwWVB3YjY0ZzUxTE9FMHRicHlDbWMwYWcwcFdDS2pxOVI3S0JFMnhwNmU5eXd3a25JZFdkM3B2c1psUUE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-1cb6b3c8",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Robinhood lets Elon Musk's Grok trade for customers with human approval switched off - Startup Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmRJRmk3VnpENnEycTNyLXJkaGdLNV9tVTBpNTdsWDdhT3FJMXh2bVpUOWxiU1VWME5ockZ0bHZUWXluT2luR0tEVWhqQmVxYXFuWUdlc1g4ZDdCX0dpUWFocGZMNzM3U05GTE5jOHFaekRKQ3ZGeW1VTTlNVWpOWUZKX3VFZmEzejhLZ185WWM3RkV2ZHd6NFhQTFJxSmhETTZFYU92bmZrWkFmLTJJMw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e57e7929",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "talent_governance",
+      "summary": "Robinhood launches Muse connector, plugins in ChatGPT and Grok Bot - FX News Group",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmdBdTctSFdZaUZZb2s4UThsRlpicnE3MVhKU1pYTGUzbFBwaWl6VEVXNjZnWkVRUEZwSThCT3RBTUZ2U21OV0RQRXNOMm13amR3SlZTNUJvTGthMFBrLUpBSXNvbEZUQjNLdThYQkR4MEdpVXZjNkxCVUdSX296REI4ZFVGLUROaDRfNWNpSnh1c3JFU2plMl9zOVBQbFpBU3IxN3BMNmZ6d2hGV0x1M3NXN2U?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:12:37Z",
+  "last_updated": "2026-12-18T21:28:50Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -20,7 +20,7 @@
     "index": 4.9,
     "components": {
       "average_lab_fragility": {
-        "value": 0.286,
+        "value": 0.288,
         "weight": 0.35,
         "description": "Mean fragility score across labs (0-1)."
       },
@@ -281,7 +281,7 @@
           }
         }
       },
-      "events_count": 894,
+      "events_count": 896,
       "last_event_date": "2026-12-18",
       "top_drivers": [
         {
@@ -308,7 +308,7 @@
     },
     {
       "lab_id": "anthropic",
-      "total_score": 3.8,
+      "total_score": 3.9,
       "breakdown": {
         "compute_chips": {
           "score": 0.51,
@@ -350,7 +350,7 @@
           }
         },
         "policy": {
-          "score": 0.83,
+          "score": 0.97,
           "max": 2,
           "items_triggered": [
             "C1",
@@ -358,8 +358,8 @@
           ],
           "items": {
             "C1": {
-              "intensity": 0.338,
-              "evidence": 0.511,
+              "intensity": 0.479,
+              "evidence": 0.92,
               "corroborating_sources": 3
             },
             "C2": {
@@ -448,8 +448,8 @@
           }
         }
       },
-      "events_count": 272,
-      "last_event_date": "2026-12-13",
+      "events_count": 273,
+      "last_event_date": "2026-12-18",
       "top_drivers": [
         {
           "item": "G1",
@@ -616,7 +616,7 @@
           }
         }
       },
-      "events_count": 1035,
+      "events_count": 1038,
       "last_event_date": "2026-12-18",
       "top_drivers": [
         {
