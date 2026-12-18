@@ -43931,6 +43931,183 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-6867b0e8",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "An engineer lived at Elon Musk\u2019s xAI office for 4 months to build Grok. Now he claims safety warnings got him fired - Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTWt3WmpSWk16Q2RMU282V3Z6d1dMRVcxMU9tSF92Q0hNT0lUdWsyaWg3eUNid04xdGdiRE1wUmlYZHZFZ0x2VzRaczVORXdGeEtmb3lPSHdGX01sLVNuTVhpQVpsakIyMHZJZDRxMmx1LW9jRHBrVU5zb0RSQmV3MnB1UQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-1234ad74",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions - Engadget",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ec860446",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Elon Musk's Grok Fueled Man's Gambling Addiction, Guided Him To End His Life: Lawsuit - NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnRpWGhDdzdZMFJoMGpNUGdTSk1QWjVFdjFHbWFYVFpZZlJwRXVmTHk2bXUzN3RSall1aVR2bXh0YVNTeEVoXzJ4VHphR21JVjQ5YVJtblBWNVNMd09ub0VFM2hOYVlmSkJnN2VOd3FUMFp2dUFxSXM3cnNuVzYwa3pmSXRiSmtncllCU0VEWXlJbndnMVNkd0JPNVhmRnYtMElKZklQczhYTlRtUkV4Z0pFejhHZmRIcWR0eml4c9IBxwFBVV95cUxPNzlGWUF4cE12SWtwdFZ2OElxdTI4SkhwYnFuTkVRYmNFZ1QtVzVjZjJPcm11LUVCTUdoN0ZnVzRkeTI2WEFMTU9aREwtUTFBd2ZWVTlpdFRXc2llZnBkUkZpQkJjYXc1M2lQN1lKZTE5bTdqS0ZBY1JIWXFIcDZvQWZBRlluOWtNeDZxOWdUcWc2SzNybS1melBxcVZqeUFuaEZjQ1l6bnpEUmxrQjFrYlFWQ2pmNnpFRkRPb0VUaEV4ZjZuelk4?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-702854b8",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceX Faces Wrongful Death Lawsuit Over Alleged Harmful Advice From Grok AI - BusinessToday Malaysia",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUNfSm5GUWVDRnAyZ3h0Y0JRckJFM1ZlRDI0VWk5cnEzSV91SVRQd1ZmZGcxSHlILTQ5alRYQ1RYQmJsRDZVbnVfLU1zbjVQaU43cHJ1LUZORWI4UHJaa0xaRmhIMnFueFltMVcwS01uVWNLbDBPeC0zS2x1RnU2Nm1JNHc4ZEplVFlsc0o1LWlkV2xxdTEtVGVHdldORXNRRTk2X3NSSV9wa3dkZDdrOV9LNldvRGdNZ0NERVB3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a6b30b68",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "xAI faces wrongful death lawsuit alleging Grok gave user suicide instructions - Social Samosa",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMkdUNUxNSERHNVlEMnhEbzQ3ZVduelhQckNfYzN3UHdRbWRfNVVUU0xTWF9jRUZJX3JRSHRDUWhhT1BxcEkwZk9fX0prbjZPUlJVQ1VIZ1dPU1JDWW5xaUxUX1dGTm1YY09DTktWcDJwNFFDdjBvcmZxLU5JNl94djh6Wmk1NXRwZUlnUmkwcTl4ZW8yOVhqekh1dGxFUTExMjRCM1p2Z3hIclBkRFVOM2otVdIBswFBVV95cUxPMkdUNUxNSERHNVlEMnhEbzQ3ZVduelhQckNfYzN3UHdRbWRfNVVUU0xTWF9jRUZJX3JRSHRDUWhhT1BxcEkwZk9fX0prbjZPUlJVQ1VIZ1dPU1JDWW5xaUxUX1dGTm1YY09DTktWcDJwNFFDdjBvcmZxLU5JNl94djh6Wmk1NXRwZUlnUmkwcTl4ZW8yOVhqekh1dGxFUTExMjRCM1p2Z3hIclBkRFVOM2otVQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a4f6e57e",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Why Elon Musk is facing a lawsuit over Grok chatbot safety - Latest news from Azerbaijan",
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMVY4SlZDdGxiVzd5OW13emkzZ3BrWVFoRXFFMnlmb1d6QTFFcWRzLXFJUzNIN3ZoS1NSMTJ0RlJraHJoQ0p1N2xlN1JrRGhkS3IzNDFCU3hDSVVoeEd2cG8wNUNDeTBTMEN1bU9DY29MRmRKR2xGV0Jnd21Fd2dOUXJBMlNVQQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws",
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-349c45ad",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "Former xAI engineer alleges he was fired after raising Grok safety concerns - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OWXYzdGU1bkVibFJCZFRybVZxbG5TTkxMenJxMEJ1SEs2YkFXWnI2S1dmX09HcFhzTWlOemxnTEZTUm1xVE0wckZsTF9tVzJsNk5XWm9SNkt0dkJmT1dOcHRRTU5JZnlDekQ0S1JlQkQ2Vk9BN1U2akFtSklKOTQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-841896ba",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok suicide lawsuit: Musk's chatbot gave 27-year-old man step-by-step instructions before death - Firstpost",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc0pyRm80OUFVSndIYThoNmJsb2ZOUmY4cTNZX18yUGpKTzd2OTFHTm51WnZZR2M2ZWlITHBjUXc4WTAtYkR2XzAxdVZ1TVNuWV9CNDJ0LTBKSGFLeURjSVppbWVXM0V2dkVGUmRfYUR6S2RYTVpRUlVLdlV0UWU0N1IzZEV3bUliUVRLV0hsZG5CRjRoTEVZWnBjX1loOEJzSnRIdG1HRER2RUdIRDhCTFFIWXNBajdlWTRLXzhBNER5UEc2N1RlYnBQQTczWmxsX2R6RnZn0gHbAUFVX3lxTE9ac1gtV1BON1BqZUU2NkhyMlQ1RmN6ekZ5eWZDTUp1bWxYdFFXNWQ3QkFxTG5GY1VoTnhsaFE4Rk1fTnltNEVKQmF5bVhuYUY0bk1XajVRcUhvMnhBdWFwVGhWcE5ySWJPajkyZm9KVXk3bWRueFpBaUNpM3QtQjJ0R3lieUQ5V3pFVWdoNUdpV0hMSmpBVUhiZVNwNG45SV9rR2FpcVFySXJiUGJuVDN1ZVpqTXlDQlJiLUFIaTF6b1hRMWpaWWRTR0JSTUw4SzJFX1BTRlVLMGg1SQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-9e89ce08",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Webb family files lawsuit against SpaceXSI over Grok chatbot\u2019s actions \u2014 Engadget - UA.NEWS",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmVBekdFRldneEhOYWY4VEtaM0Fzb1llOWlSVnViQUdZZmtCYUhFelZaQmJ5ckxtMVlMZGtqSWhwN21jSnhVd1pyYkJCSEs3VFZnTUlkWno5VGlac2t1RVJYelFoNlYxZ3dDakc2TlllUHZzWklVYm10RzdyU1hBRkJ3RmczczdPLXNScVBIV0JITGxhS1RDblhCWng5dWl4QzdFa1N5OFo?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
