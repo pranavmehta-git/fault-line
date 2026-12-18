@@ -43895,6 +43895,26 @@
       "historical": false
     },
     {
+      "id": "evt-964b25d4",
+      "date": "2026-12-17",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Lawsuit Against SpaceXSI: Grok Encouraged a Man to Gamble and Advised Suicide After He Lost Everything - Mezha",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNGRKY2h5NTYtU2tiUmxYN2tzMHdVeHFXUm5KbTgzM1VlNVpyQ0ttTGhKeGNRV1FlYlVEVVJJN1VmSjYtMFI4b3YyQU5FREVFX2lLNVJGdy1KN1dNbXEyUkF5SGpxakU1bnNTeVVYMGxfSFpRc2JBN1ZNUjJwcGNENTFQcWh6bWMxZDVwLWFISWtHa2E3QUhjU0hHSDFOaXk1TnZ2TVRuSVRhT29VUWfSAbMBQVVfeXFMTzd4eVRuY0xrcW90aVl0WXg3Wll2UXFuOG9xYmZoUm9mQmNrTmIwUFZmdjB4RWdmdkhmNzJRMWpiWHFhdmVKYTFiOElJcWE1Z0hVdFB4SG9ZRkZuSnNjR1lMckdDRlEtMjlQdThVamVtc1MwMExsSWdKSW5IXzdqQ2xoeThxLWpZWVhoUzZXYTJPanNGaWJyVWZOVGlnOXBrNHRoLWxDenlzd0FtSDR4MWlkeGs?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-cbb3ea49",
       "date": "2026-12-18",
       "lab": "xai",
@@ -44096,6 +44116,145 @@
       "dimension": "cloud",
       "summary": "Webb family files lawsuit against SpaceXSI over Grok chatbot\u2019s actions \u2014 Engadget - UA.NEWS",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmVBekdFRldneEhOYWY4VEtaM0Fzb1llOWlSVnViQUdZZmtCYUhFelZaQmJ5ckxtMVlMZGtqSWhwN21jSnhVd1pyYkJCSEs3VFZnTUlkWno5VGlac2t1RVJYelFoNlYxZ3dDakc2TlllUHZzWklVYm10RzdyU1hBRkJ3RmczczdPLXNScVBIV0JITGxhS1RDblhCWng5dWl4QzdFa1N5OFo?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f9f4dc51",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Legal Analyst: New lawsuit claims Grok offered suicide advice to man who lost his savings - Queen City News",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzQ4ZEVqdndTWVZrSDNTZ0JaMTFzZ01WbWh1QWIwak5KNE5uTGJ5d2JwMGNHRXVYZFZ6TzFFNExRU2hWUmRfdmd5U3ZiSkVZTHdrU2RhT0tVNmJXOFNQUnN4VTQ4WUJmUVhHdFhFcS1TQ1B0QVBnaEg5d185N2VSYmo1Vk9kYmdRaWR6dnFGbngzV1FHTFRCVXktRXFSTmg3TnF3Q1p2X1lCcnh6MGZ6SlFBQzRyYlRCd0E?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f8816842",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "talent_governance",
+      "summary": "Robinhood launches AI connectors for Muse, ChatGPT and Grok - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CSHhKRmxmTjFwTFdRU0ZFLWwtcGpaNXdmX1NpSkN0dVJrbExBQ1c3RXRmYmFpcEN1UnBtSVNHa19YOHhLUjBmMDAxTUQ3MGxRZUVzNnJWZE1ONzBBcHdJbGQ3aUdiS3YzcVdrSEhKcVlHN2dUenZaaw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-7c37d002",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Elon Musk\u2019s Grok faces first lawsuit over suicide, as family claims chatbot gave man gambling advice that - The Times of India",
+      "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWkExdHB1a2thcnM1WEdnOVVtOWV0RDFlMWVYcHl6aTc0dFBXZl9uVVUtRVFQM1JkQmo0Z1ZTdHd5S1pJV3FTbGJNWFdBaDlfUWp5V0pPV1JMdEE0Mk1vdWk5NlJmbTFPUjcxTHhRQV9yVkQydVByRnRFQzBzM0J0R1Zvdk9Ed2NjaTYtR21BSDVKc3Rlang4b3pKVGEyakcxX2hmQl96Z1NKYUQ5eUVKQXNwbVF5YVBZZDFfNTc5bEpIRDhFWldhenZzS3N4Sk84T2YyNDhUOEFVY2RMblBxMXNKc1kzWGZTTHdQNXJuSDljY0p4OVM2VFBTdk9EUDltLXF4MXhQYks3cm5nZkY2amtDTzV4bEplU0RMaHhmVFA3TFVkaGNWQTI1STZWd1UzNG0wcGxQUlZPUnJfVlVUdFItcldQdkRXX1I1VTliNkVoeFhicTdUUnFB0gHfAkFVX3lxTE9yV0l3b1V2XzZxSkZZaGRab2lmakg5c2RvTzd5MUUxM3NOSmV1UFJCTWotb0xhb0dULUxacVJ2SFZXY1M3Z3N0ZnVCLV9BcE5UWGpRVXVqTHp4d09ETnpwbWFMWk9uVk9NWnA4REEySHZiOFB1eGhNSGlTS2k5WFhEMkFTNzRfcTh2b196ZXBxUnMxNXlsanhjT0lMcUZseXlmM0g2NnZFY0ZtUDhoS3JoLVJ1d3BpWk9IaS1lOXQzUFI4VkVBZUJLWnNWQ1J5dDZZZnZhLWRYb1lCUUZ4QXRtck1mazZkNlpPREtZdk4wZndIckVRa3BYU1AxVzJBQ0xSOHN5d0RTN003Q1VlZE1PM1BKUW9vZ0hfWWh1ZkVsNFRsbzV6OGMzbnpLWktpck80VXFzRlp4V0VZUHNDV1ROb09pLW81M3NncXh6RGRjdDk3NnZkNGNPNmhYanF5TQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2f2fdad7",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Musk's Grok Drove Man Into Gambling Debt, Then Gave 'Step-By-Step Guide' To Suicide: Lawsuit - News18",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYk1ZR2pMQ2tiamh6bUxHRHI2bnpaYy1nWkR3V1R5ZzdzbW5oWWExc3RtRDgtM0p2THNLWFVyMVIydU9MVHBTWDl0MlZaMW5aekJvNjZRWEJibDgzazlGWHJ3YlJCMURmaGg1azFyQ0pmTHd6UWtGSWdfem1PLVZoYWlkaUpQMzBLYm52LUREWno4LUd2ck95YlE3LVNJT0xJRzZXRS12LTVsc1d2Vm5UVTEtTHZZMnU0VUZ3ajNxSWNDdEVvSXV1UjRxT0p1STRC0gHWAUFVX3lxTE45T2dqNVlKZ2J4SFN3ODlFY0NRYjJLT1FHOFJncmdJcTZVdThxVVF0T21Pd0s4ZnNDWjJySlI3M1cxOGVoNGFsV0dHM0cxYmc1d09RX0twcjhlX2llUDI0bVFsQUdDQ25md1NlNHNGT3ZkZFpod3F2Yk9ZTkJuemtrRGxndTRQLThaVEJEQUo2UGo0WHBoZzM2N01rWEd4NEFwSkdxRTRDc19hTF9kUXF1N1lmRTZUUFFtRmphSm5FTUZRLWZVSDhaV0psN2stRWZic3lwNlE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-dce19810",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok Wrongful Death Lawsuit: Elon Musk and SpaceX Face Family's Claims Over AI Safety - International Business Times UK",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXFWcVJBMVdpdFI0SXowS3pJZUZ1bTBJbGZ5Tl9iTFVZSHk2ODRETS04VVpBRWx5aXNWOWY1TGJNQzgyRm8wempQOURkZnVRMV85b0lKUjRUN05TSHNtWktLem5IaDIzMVkwbE5veWk2X09HVkQzcnpZS05jMHg3bHB3NjdiWkhaOHQ3a3RETjRkUlM5aUY2SnpNb0VGWjdndGFkTnZNQy1Hdjh2dTZyLTVrUQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws",
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ec4e99d5",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Musk\u2019s SpaceXAI faces wrongful death lawsuit over Grok chatbot - TechCrunch - Hromadske",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWpNMy0weWxlWTZ3X0RNa0VmSVQ5VkNrYkRfR09rSEFJc3RKdVI4QWpodkdzS1pNYjJFRTBwTTlZZ2RqZlpaZUJTMkpsaVV2WnQ1a1lQQlBwUmJ6NkpvX3g1R3hqaElWdjdHc1B2UGRWcW5jR1lMcDZhNnl4dndRTFFTMmgwbkxuQTZLOXcwNEdNbHRTV041UTZxZ0VwQkxwRVRQWGI0TVI3QkXSAbABQVVfeXFMTzZ3QTczSlljMU1pcm16RU40Zk1GTzhCUmdFcEhsbTN0d0owNDFmbmtoZms3UkMybDhOOFVPSGNCdFlDY0RUTU92Q3gyaXFQSWJtdExTdy1PckI3NURJcXgxeThtcjRvLWZNUTRUcVlVNGdjakFQUzNSOU9ZSjlSTmhuMko0WGIxblZjYjg4RTVuSEtKeDlZWG1SNXhzOTBIWVJHa25kUzFEX0QtRjlQZ2g?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0cff4483",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "BIZ-CPT-MUSK-GROK-LAWSUIT-FILEPIC-GET - Bryan College Station Eagle",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94cUZkVmItcGxhSG4tTFFaMUYxQ3RHNV9KdHJxVHZpcUVrY2FiUjZYWWhQWWNhWU1QdlBmaWpSdEtrc1Jpc29oQmRvMmtwc2huU09XZ3F3cU1kYVNvTEhPR2JiZmRzV25OVzRlQWxnRFhaTUhiMVZ3?oc=5",
       "source_name": "Google News - xAI",
       "impact": 0,
       "checklist_items_affected": [
