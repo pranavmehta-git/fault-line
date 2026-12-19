@@ -44524,6 +44524,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-2dac3e30",
+      "date": "2026-12-19",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Howard Lutnick\u2019s Nvidia Hearing, Jassy\u2019s NYC Warning And Musk\u2019s Grok Plans: Mag 7 Voices This Week - Stocktwits",
+      "source_url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLXFqSlJyQjBrYlRqVG9KMWNDQmZwVjluZDlWeFh3dkFmRm1WWDhRcTZMOGNuN0tCS3NacWtoLXlYTE1EdU1NdDFVejYxLXFONFJXcmtxOE1xeXF1MDFlcGp1THBVUXkxbjE1V25Jb0JBa3Btb2kybjh2bjRMazdiWkJYb0NqQ1g3akxBRlFLWGpvWkdXZnEtSnhmWlNvOUN5OVpRQlFSNGRDOFZmb3BHVGdBUmw5Z2FyUFNWUVFkVnhvRHZvaExJRDR2STU0eVdSRnlMb3NwSnVFbFJEQ2c3YnNmb0ZydFJMQS14TThZVGV5b2dDNlVEVnF0S2VVRFdhYl85QVJOeDg4Wkk3NHB2dUIxQnVZMEhBTnFQc3RDQUE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
