@@ -44378,6 +44378,98 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-ca8636cb",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "ChatGPT\u2019s Skydive voice control is now on Windows",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-718f9b0b",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "societal_impact",
+      "summary": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-9e100577",
+      "date": "2026-12-18",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "From better models to faster inference with Etched",
+      "source_url": "https://openai.com/index/faster-inference-with-etched",
+      "source_name": "OpenAI Blog",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "lab_blog",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d0c9c5cd",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Man Killed Himself After Losing 401(k) Using Grok Betting Tips\u2014Lawsuit - Newsweek",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNE5CR2U2clVRUnhycmtlM0NqMUh0NHNvUWtTSERpVl9hb0w4Y1h3RkZib1BhTUk1bkotVk5oLVBjczhEYUFMN0NvM01uaGo4MlB5a0t6WjgxT0JBV0ZZQXZ4WmNtcEt4WVdjeTh0RkVCNTFoS2cyNGlMLWhqWVNUdnNiLVFYUDN1akM1SHE5aEJIN3ZJSFI1cGZNOEpLajkzekNTag?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d7a38ea3",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Lawsuit accuses Elon Musk's Grok of coaching a Maryland dad into gambling debt, then advising him on suicide: \u2018They took my children\u2019s father away\u2019 - MoneyWise.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPakxRR085RWlQakp5blp4S1RhaUQ4aXgybENfZVhPQ0JsNDFPYXA0OVhycE9DNVhFVnVaTy1SVjlILWppcU92RWVBZVhQRy03dHZXb0RyR3VidXNmMzJGTHQwSzg1aVpqOEo3ZmFERWNkWUdoVXJtTy1rNFdWb1h2M2MzbWExZG5weGVR?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
