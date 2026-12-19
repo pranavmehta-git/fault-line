@@ -44470,6 +44470,60 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-45f695df",
+      "date": "2026-12-19",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Grok Bot just landed on CarPlay to handle your work chores from the dashboard - Digital Trends",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNll6TEozNGNSUlhlemw4eTVsblIxR1E1SGJVWkoxb1AwRUZLVWVZaG1zbHFJdFVTTXZnOGJ5ZXRmQVp2UGFEanJZQVhFRURHRnkzR011YUJqWlpDZ0wwUDN1QXlJM1EyV1pfOC1nQmFhZExBZVRhcGU2TmxXUjAxb3V6UFlqMHpCRnVuWVc2WmJoZ29SS3pHdkc1eDlNVUIzVkptU3h3UWVaOGphb1p1TA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G2"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2695dc50",
+      "date": "2026-12-19",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Lawsuit Against Grok Over Richard Webb's Suicide - Meteora Web",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3ViWU5odnc2dFQ3d1A4UmpPMUh4OWFmTFYzck5vUXN1RG1HVnhBTXdHUFYyZGF6ZWIxZlBLYkI4UTlxRmtKRHV5bzg4NlBLTkRZVE9VWUppTDlQUjdhdnZoTlVlbHBLdE01emcxUWFROEFzdVVZUFdQdTAyZUl1NV9mNFJnbTIza2VNZzQydWI?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-20cea08e",
+      "date": "2026-12-19",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "OpenBot, an alternative to Muse and Grok Bot that runs on your computer - Pasquale Pillitteri",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUS1HVUl6VUlhTjBUX2lYQmVwbG82akNYY3ZXSWlBSlo4N2FpYVRmWDd6ekl5WElJcUVMLUJINDBVd0xCcEFCQUhoMzQ0VHo5ZERPcURkdThwdTlJeERweWZPT3duODczOFJWUEFIN21JTUhyU216c00wdlY3enctcFp0S1hKbmItVjZfeW5xRV9ndnNIcHN1bXRpeTdpLW9lMmJlUw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
