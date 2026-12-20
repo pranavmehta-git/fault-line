@@ -44600,6 +44600,64 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-01f9f261",
+      "date": "2026-12-20",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Elon Musk's xAI Fired Engineer After He Raised Concerns About Grok, Lawsuit Claims - NDTV",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWliSWt0THM2eEVBTXdZTl9kenZEdEk3b255dWRnZ1NoMDdkMVdiWERzVmM3eWFqdW1Fc0lpOXlSX3BZNElUS21ROWNnbkdrdEdweEFaU245STdnUHVObG42ZUNUcDhJSnozSEpIMGgwMVVsVGpUaHI1Tkc5UEFVcFRuaW85X2FXcU5kbWgyRXRPS2JyZ0RzWXBocVVJYjROaGNCMk52Q1d6dEEtLXlTb0U4a3dhYXVKMUHSAcIBQVVfeXFMTzlzdlNfdldnSXZwNUk3Z0w4QzhHbDA4SGVBdThKV0R1bFFjTHJqMVB4dktlMlJmTi0wZ0lLcFd0RXlITXBVZUkxSS1qZmxRcTlVVDNLYjJjeGUwNXhTWDhlWWxBSUU0XzAtclJZUU9iWHZuUFY5NGh3OEpEdVRGY1E1SjhxejRVMUNOSWxhd1U1LWdSUG95M0dNS3piZDNqT0g1RHRjLUVETkZUNDlST2QzYVluWVhGWVdtbVR2RnQtdXc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-ceaada51",
+      "date": "2026-12-20",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "Former xAI engineer alleges he was fired after flagging safety risks in Grok - The Pioneer",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckg0LVZ5bmxhRXBEcW1ETFBnNmpTYmlqc0pycXhrRjByTXoxcHJkLU9SVmdCTXJSTUVYdDByTDduc09VenZFcHlyOHBzeGFhN2dHTUlsbjJWYnM5Uk10MU5mN2ozVXVRUmdOZXFRLVJqandCTDJfWTFWdnRGVDc2azJOS053Yk5pTkUtanJSampYVklsVVJpc09iMlczRFZtQkNQa2pScmZidTMxYmVBVGZ30gG_AUFVX3lxTFA2NWxud1BKU0licXF2b2EyX1RvMGdIQlluRWppekt2TXVXZ0JTMXl2TlVaWWgyLXpfTVljS1hrMzZVX3kzNmdjbVlfaFpSa2VFR01fSkZINExNdWFPNXZVeWw5YmFsOFBJTHpMTGVBdElJZ1ZpSC1BQmNYci0wRElqSGwybF9DN2cxT1UyRWZoamQyZFZwajcyRUdFZFdZUUVQUzAtUl9rZDBqdE1pLVRJY2N6ZUlHNEFIcWk0c2dr?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-28a89167",
+      "date": "2026-12-20",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok Chatbot Conversations - NewsBreak: Local News & Alerts",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPN0RGQjJjaWV2SUx0azF0TDBSV01fZzJ4VTNRTHVXUHZRVTd6NVpycHZQQzVhb3JhbmxQcW5BRTd2MHJIb0lQY0c0Vzh3YWt3RkgzM2lUeTJ5ZEh0SkJPbFBqLVE0SG9ac2NrNmpvVnVjVXNmaXZGQk43V1JTaVhSQ0RQdXI5eFUwVGxWd1UtMWRGam0yMHpTaVplRnB4WUUxZzBMU01BUzdrc2FseGpHemx0STJWVlhCamRCbTV4clVPcTRzaXln?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
