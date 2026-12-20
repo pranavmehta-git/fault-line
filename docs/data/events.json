@@ -44658,6 +44658,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-3debe4ae",
+      "date": "2026-12-20",
+      "lab": "xai",
+      "dimension": "policy",
+      "summary": "Ex-xAI Engineer Sues Musk\u2019s Firm And SpaceX, Claims Grok Safety Warnings Got Him Fired - NDTV Profit",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRmlyNEVWcXZqVFRNQXRrbnZCeFFCMENDV3ZzaEtKeEJlYmdxajB6Q2lkN3Y2Y2k0SFV3bVF3NVgtVFlWRzZrTndyeUpnTndPOV9ZY3pkczA1bDRieGJQV1ZnSFBmNm5fd0ZXVm5sS2hDUEVPTXVlUlV2QXBpOG91dVFqSWRIS09POXZzUENQUEh6dTdyTER4WWh4eWpXbjJXT2JkX3dMdy05dDZRR1R6WFpWUzFBZU9uNmUyeTN0cm9OaEtpS3h3c3VWZjE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
