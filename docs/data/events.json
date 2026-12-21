@@ -44676,6 +44676,46 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-307b073f",
+      "date": "2026-12-20",
+      "lab": "openai",
+      "dimension": "policy",
+      "summary": "Longboat Key Uses ChatGPT and Grok Without Automated AI Compliance Monitoring - Windows Forum",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOLXZVTWRsR1QwNnd5bHhoT0tYaENWQWZNOV9FcHJwNXZqMDllT2ktejhwOUJpTmUzemFzNWlQYU1VWTgtMjlORHpPbXZ3dE5tRXJZV0JqSEdud0NEMmZldFJCWDgyNVk5OXM4d3hXR2g0YzlGbnplMFNxMWdXUVYyOWZYVGthN0dOWmdOUm1KcEZ0NzZYWWFHeWtDMWo1MHRyblBuLVpWdWxOR3o2WmpRbG04akt5QQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "C2"
+      ],
+      "confidence": "low",
+      "tags": [
+        "compliance"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a787b46a",
+      "date": "2026-12-20",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok's Betting Tips Wiped Out a Father's Savings, Then Gave Suicide Advice, Lawsuit Claims - www.techtimes.co.uk",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcDZtVWMtX2VWaXdsWVU4ME1STUdEX2NTeVBsYVhOVWZIekk3Sm5mNFRSUllXUlRwalZrSjlKR0Fmd0xGNWNtN2ZvSXVTVkFENVRLMDVnWlJCTlFENDZ4MnU1TVdVTldJMmpSQmRUbnljMnlDWHpmWC03Qm9vaXZFYXFsZmhFRmM2?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }

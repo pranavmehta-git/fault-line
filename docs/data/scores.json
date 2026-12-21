@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T20:58:16Z",
+  "last_updated": "2026-12-21T03:28:56Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -148,13 +148,13 @@
           ],
           "items": {
             "A1": {
-              "intensity": 0.647,
-              "evidence": 1.829,
+              "intensity": 0.645,
+              "evidence": 1.815,
               "corroborating_sources": 8
             },
             "A2": {
               "intensity": 0.065,
-              "evidence": 0.07,
+              "evidence": 0.069,
               "corroborating_sources": 1
             }
           }
@@ -168,13 +168,13 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.651,
-              "evidence": 1.863,
+              "intensity": 0.649,
+              "evidence": 1.849,
               "corroborating_sources": 10
             },
             "B2": {
-              "intensity": 0.34,
-              "evidence": 0.515,
+              "intensity": 0.338,
+              "evidence": 0.511,
               "corroborating_sources": 6
             }
           }
@@ -188,13 +188,13 @@
           ],
           "items": {
             "C1": {
-              "intensity": 0.493,
-              "evidence": 0.971,
+              "intensity": 0.491,
+              "evidence": 0.963,
               "corroborating_sources": 4
             },
             "C2": {
-              "intensity": 0.666,
-              "evidence": 1.992,
+              "intensity": 0.67,
+              "evidence": 2.027,
               "corroborating_sources": 6
             }
           }
@@ -208,19 +208,19 @@
           ],
           "items": {
             "D1": {
-              "intensity": 0.457,
-              "evidence": 0.842,
+              "intensity": 0.455,
+              "evidence": 0.836,
               "corroborating_sources": 4
             },
             "D2": {
-              "intensity": 0.635,
-              "evidence": 1.739,
+              "intensity": 0.633,
+              "evidence": 1.726,
               "corroborating_sources": 5
             }
           }
         },
         "societal_impact": {
-          "score": 1.12,
+          "score": 1.11,
           "max": 2,
           "items_triggered": [
             "F1",
@@ -228,19 +228,19 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.59,
-              "evidence": 1.438,
+              "intensity": 0.588,
+              "evidence": 1.427,
               "corroborating_sources": 6
             },
             "F2": {
-              "intensity": 0.527,
-              "evidence": 1.114,
+              "intensity": 0.525,
+              "evidence": 1.105,
               "corroborating_sources": 5
             }
           }
         },
         "talent_governance": {
-          "score": 1.43,
+          "score": 1.42,
           "max": 2,
           "items_triggered": [
             "G1",
@@ -248,13 +248,13 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.736,
-              "evidence": 2.786,
+              "intensity": 0.734,
+              "evidence": 2.765,
               "corroborating_sources": 8
             },
             "G2": {
-              "intensity": 0.69,
-              "evidence": 2.229,
+              "intensity": 0.689,
+              "evidence": 2.212,
               "corroborating_sources": 7
             }
           }
@@ -268,37 +268,37 @@
           ],
           "items": {
             "E1": {
-              "intensity": 0.292,
-              "evidence": 0.413,
+              "intensity": 0.291,
+              "evidence": 0.41,
               "corroborating_sources": 2
             },
             "E2": {
-              "intensity": 0.166,
-              "evidence": 0.199,
+              "intensity": 0.165,
+              "evidence": 0.198,
               "corroborating_sources": 1
             }
           }
         }
       },
-      "events_count": 899,
-      "last_event_date": "2026-12-18",
+      "events_count": 900,
+      "last_event_date": "2026-12-20",
       "top_drivers": [
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.736,
+          "intensity": 0.734,
           "corroborating_sources": 8
         },
         {
           "item": "G2",
           "dimension": "talent_governance",
-          "intensity": 0.69,
+          "intensity": 0.689,
           "corroborating_sources": 7
         },
         {
           "item": "C2",
           "dimension": "policy",
-          "intensity": 0.666,
+          "intensity": 0.67,
           "corroborating_sources": 6
         }
       ],
@@ -317,8 +317,8 @@
           ],
           "items": {
             "A1": {
-              "intensity": 0.503,
-              "evidence": 1.01,
+              "intensity": 0.501,
+              "evidence": 1.002,
               "corroborating_sources": 4
             },
             "A2": {
@@ -337,19 +337,19 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.483,
-              "evidence": 0.932,
+              "intensity": 0.481,
+              "evidence": 0.925,
               "corroborating_sources": 5
             },
             "B2": {
-              "intensity": 0.236,
-              "evidence": 0.309,
+              "intensity": 0.235,
+              "evidence": 0.307,
               "corroborating_sources": 1
             }
           }
         },
         "policy": {
-          "score": 0.97,
+          "score": 0.96,
           "max": 2,
           "items_triggered": [
             "C1",
@@ -357,19 +357,19 @@
           ],
           "items": {
             "C1": {
-              "intensity": 0.475,
-              "evidence": 0.906,
+              "intensity": 0.473,
+              "evidence": 0.899,
               "corroborating_sources": 3
             },
             "C2": {
-              "intensity": 0.491,
-              "evidence": 0.964,
+              "intensity": 0.489,
+              "evidence": 0.956,
               "corroborating_sources": 4
             }
           }
         },
         "demand": {
-          "score": 0.46,
+          "score": 0.45,
           "max": 2,
           "items_triggered": [
             "D2"
@@ -381,14 +381,14 @@
               "corroborating_sources": 0
             },
             "D2": {
-              "intensity": 0.456,
-              "evidence": 0.84,
+              "intensity": 0.455,
+              "evidence": 0.833,
               "corroborating_sources": 3
             }
           }
         },
         "societal_impact": {
-          "score": 1.02,
+          "score": 1.01,
           "max": 2,
           "items_triggered": [
             "F1",
@@ -396,13 +396,13 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.616,
-              "evidence": 1.607,
+              "intensity": 0.615,
+              "evidence": 1.595,
               "corroborating_sources": 6
             },
             "F2": {
-              "intensity": 0.402,
-              "evidence": 0.671,
+              "intensity": 0.4,
+              "evidence": 0.666,
               "corroborating_sources": 4
             }
           }
@@ -416,13 +416,13 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.709,
-              "evidence": 2.439,
+              "intensity": 0.708,
+              "evidence": 2.42,
               "corroborating_sources": 6
             },
             "G2": {
-              "intensity": 0.613,
-              "evidence": 1.583,
+              "intensity": 0.611,
+              "evidence": 1.571,
               "corroborating_sources": 4
             }
           }
@@ -435,8 +435,8 @@
           ],
           "items": {
             "E1": {
-              "intensity": 0.318,
-              "evidence": 0.465,
+              "intensity": 0.316,
+              "evidence": 0.462,
               "corroborating_sources": 2
             },
             "E2": {
@@ -453,19 +453,19 @@
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.709,
+          "intensity": 0.708,
           "corroborating_sources": 6
         },
         {
           "item": "F1",
           "dimension": "societal_impact",
-          "intensity": 0.616,
+          "intensity": 0.615,
           "corroborating_sources": 6
         },
         {
           "item": "G2",
           "dimension": "talent_governance",
-          "intensity": 0.613,
+          "intensity": 0.611,
           "corroborating_sources": 4
         }
       ],
@@ -484,8 +484,8 @@
           ],
           "items": {
             "A1": {
-              "intensity": 0.474,
-              "evidence": 0.903,
+              "intensity": 0.473,
+              "evidence": 0.896,
               "corroborating_sources": 3
             },
             "A2": {
@@ -496,7 +496,7 @@
           }
         },
         "cloud": {
-          "score": 0.93,
+          "score": 0.92,
           "max": 2,
           "items_triggered": [
             "B1",
@@ -504,13 +504,13 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.558,
-              "evidence": 1.265,
+              "intensity": 0.557,
+              "evidence": 1.255,
               "corroborating_sources": 4
             },
             "B2": {
-              "intensity": 0.37,
-              "evidence": 0.586,
+              "intensity": 0.368,
+              "evidence": 0.582,
               "corroborating_sources": 1
             }
           }
@@ -524,13 +524,13 @@
           ],
           "items": {
             "C1": {
-              "intensity": 0.125,
-              "evidence": 0.143,
+              "intensity": 0.124,
+              "evidence": 0.141,
               "corroborating_sources": 2
             },
             "C2": {
-              "intensity": 0.287,
-              "evidence": 0.403,
+              "intensity": 0.286,
+              "evidence": 0.4,
               "corroborating_sources": 2
             }
           }
@@ -544,13 +544,13 @@
           ],
           "items": {
             "D1": {
-              "intensity": 0.131,
-              "evidence": 0.151,
+              "intensity": 0.13,
+              "evidence": 0.15,
               "corroborating_sources": 1
             },
             "D2": {
-              "intensity": 0.297,
-              "evidence": 0.423,
+              "intensity": 0.296,
+              "evidence": 0.42,
               "corroborating_sources": 2
             }
           }
@@ -564,13 +564,13 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.474,
-              "evidence": 0.902,
+              "intensity": 0.472,
+              "evidence": 0.895,
               "corroborating_sources": 3
             },
             "F2": {
-              "intensity": 0.32,
-              "evidence": 0.471,
+              "intensity": 0.319,
+              "evidence": 0.468,
               "corroborating_sources": 2
             }
           }
@@ -584,13 +584,13 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.291,
-              "evidence": 0.41,
+              "intensity": 0.289,
+              "evidence": 0.407,
               "corroborating_sources": 2
             },
             "G2": {
-              "intensity": 0.319,
-              "evidence": 0.467,
+              "intensity": 0.317,
+              "evidence": 0.464,
               "corroborating_sources": 2
             }
           }
@@ -603,8 +603,8 @@
           ],
           "items": {
             "E1": {
-              "intensity": 0.313,
-              "evidence": 0.455,
+              "intensity": 0.311,
+              "evidence": 0.451,
               "corroborating_sources": 2
             },
             "E2": {
@@ -615,25 +615,25 @@
           }
         }
       },
-      "events_count": 1050,
+      "events_count": 1051,
       "last_event_date": "2026-12-20",
       "top_drivers": [
         {
           "item": "B1",
           "dimension": "cloud",
-          "intensity": 0.558,
+          "intensity": 0.557,
           "corroborating_sources": 4
         },
         {
           "item": "A1",
           "dimension": "compute_chips",
-          "intensity": 0.474,
+          "intensity": 0.473,
           "corroborating_sources": 3
         },
         {
           "item": "F1",
           "dimension": "societal_impact",
-          "intensity": 0.474,
+          "intensity": 0.472,
           "corroborating_sources": 3
         }
       ],
@@ -645,15 +645,15 @@
       "total_score": 1.8,
       "breakdown": {
         "compute_chips": {
-          "score": 0.32,
+          "score": 0.31,
           "max": 2,
           "items_triggered": [
             "A1"
           ],
           "items": {
             "A1": {
-              "intensity": 0.315,
-              "evidence": 0.46,
+              "intensity": 0.314,
+              "evidence": 0.457,
               "corroborating_sources": 2
             },
             "A2": {
@@ -671,8 +671,8 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.301,
-              "evidence": 0.431,
+              "intensity": 0.299,
+              "evidence": 0.427,
               "corroborating_sources": 4
             },
             "B2": {
@@ -683,7 +683,7 @@
           }
         },
         "policy": {
-          "score": 0.06,
+          "score": 0.0,
           "max": 2,
           "items_triggered": [],
           "items": {
@@ -693,9 +693,9 @@
               "corroborating_sources": 0
             },
             "C2": {
-              "intensity": 0.057,
-              "evidence": 0.06,
-              "corroborating_sources": 1
+              "intensity": 0.0,
+              "evidence": 0.0,
+              "corroborating_sources": 0
             }
           }
         },
@@ -712,8 +712,8 @@
               "corroborating_sources": 0
             },
             "D2": {
-              "intensity": 0.441,
-              "evidence": 0.788,
+              "intensity": 0.439,
+              "evidence": 0.782,
               "corroborating_sources": 3
             }
           }
@@ -726,8 +726,8 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.475,
-              "evidence": 0.904,
+              "intensity": 0.473,
+              "evidence": 0.897,
               "corroborating_sources": 4
             },
             "F2": {
@@ -746,13 +746,13 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.541,
-              "evidence": 1.178,
+              "intensity": 0.539,
+              "evidence": 1.169,
               "corroborating_sources": 6
             },
             "G2": {
-              "intensity": 0.451,
-              "evidence": 0.82,
+              "intensity": 0.449,
+              "evidence": 0.814,
               "corroborating_sources": 4
             }
           }
@@ -766,13 +766,13 @@
           ],
           "items": {
             "E1": {
-              "intensity": 0.241,
-              "evidence": 0.317,
+              "intensity": 0.239,
+              "evidence": 0.315,
               "corroborating_sources": 3
             },
             "E2": {
-              "intensity": 0.137,
-              "evidence": 0.158,
+              "intensity": 0.136,
+              "evidence": 0.157,
               "corroborating_sources": 1
             }
           }
@@ -784,19 +784,19 @@
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.541,
+          "intensity": 0.539,
           "corroborating_sources": 6
         },
         {
           "item": "F1",
           "dimension": "societal_impact",
-          "intensity": 0.475,
+          "intensity": 0.473,
           "corroborating_sources": 4
         },
         {
           "item": "G2",
           "dimension": "talent_governance",
-          "intensity": 0.451,
+          "intensity": 0.449,
           "corroborating_sources": 4
         }
       ],
@@ -815,8 +815,8 @@
           ],
           "items": {
             "A1": {
-              "intensity": 0.144,
-              "evidence": 0.168,
+              "intensity": 0.143,
+              "evidence": 0.167,
               "corroborating_sources": 1
             },
             "A2": {
@@ -834,8 +834,8 @@
           ],
           "items": {
             "B1": {
-              "intensity": 0.137,
-              "evidence": 0.159,
+              "intensity": 0.136,
+              "evidence": 0.158,
               "corroborating_sources": 2
             },
             "B2": {
@@ -873,8 +873,8 @@
               "corroborating_sources": 0
             },
             "D2": {
-              "intensity": 0.063,
-              "evidence": 0.067,
+              "intensity": 0.062,
+              "evidence": 0.066,
               "corroborating_sources": 1
             }
           }
@@ -886,7 +886,7 @@
           "items": {
             "F1": {
               "intensity": 0.092,
-              "evidence": 0.102,
+              "evidence": 0.101,
               "corroborating_sources": 2
             },
             "F2": {
@@ -904,8 +904,8 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.551,
-              "evidence": 1.229,
+              "intensity": 0.549,
+              "evidence": 1.219,
               "corroborating_sources": 3
             },
             "G2": {
@@ -939,19 +939,19 @@
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.551,
+          "intensity": 0.549,
           "corroborating_sources": 3
         },
         {
           "item": "A1",
           "dimension": "compute_chips",
-          "intensity": 0.144,
+          "intensity": 0.143,
           "corroborating_sources": 1
         },
         {
           "item": "B1",
           "dimension": "cloud",
-          "intensity": 0.137,
+          "intensity": 0.136,
           "corroborating_sources": 2
         }
       ],
