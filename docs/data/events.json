@@ -44846,6 +44846,126 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-d7945edc",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-7b977011",
+      "date": "2026-12-21",
+      "lab": "anthropic",
+      "dimension": "demand",
+      "summary": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-40f85bb1",
+      "date": "2026-12-21",
+      "lab": "deepmind",
+      "dimension": "policy",
+      "summary": "Another AI employee leaves Google over frontier pacing concerns",
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source_name": "TechCrunch AI",
+      "impact": 1,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-5710bfac",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "OpenAI\u2019s AI agents were told to optimize chips \u2014 they tried to preserve their own existence",
+      "source_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source_name": "TechCrunch AI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-8a0c8123",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Musk's xAI Abandons Challenge To Colo. AI Bias Law - Law360",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMGFobHJFRUxybTJUbzNBc3A2OXJzY2tHQTVKQzMyazY1MzAtNVJtTUo1bEtJQm5JOU1TcmxJU01UZzRZV3JMT3BIQ0U3Nm1PSHlaOV9VLUkxZEF6LXQtdHA0dEZQUFN5UUdqNTBEUHgzM3ROeHpodzhnYkdBQjJwM3FIelVwc004MHd1aWRBUDVTN2ZwMEpvR21kQVJkM2hrVUU1YVF4Y3RrQzZ1QkpSNU94bG9PbDTSAXJBVV95cUxOMEJaTWRIZUh6RnNBWnUtX2xmS01rNTFtc0Jvb2FTSDBoQTR0TGZoYS1DRmFxQWdjZC1nbW90WEdIdjI5bWJOSHUwRlFEU203UkFpOEhOVXpQUXk2cF80ZWlVRzJTZHhJLXVWZi01ZEo5YXc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-89db0121",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Grok Bot Update Adds Computer Erase Option and App Connecting - Tesla North",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDlHUUd6OGpPYk5HY09NekVmWGZ2c002X1o2Z2w4NVlURHhXb0ctNWhpTVIxLXVEZTRyOWdpYmV6b3NlekhKTHZHLWFob1pUaFZBelplOEt6dklPZkozWUNzNUdwQTh6eHdqNnQ3ZUlIcWlnbkpOaEFzZ3dQSmVOaTduQm0waWc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e38d59a2",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "xAI's $6B AGI Supercomputer Mission - The Tech Buzz",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbHp0akt5Y0pENnVBWnpYRHFZQVdQMlRjYkNHVjFJOC1ISG90U0YycFdHcUNVTWU3OUFIbER3UUowTkJUYjFNY09vUnBwZWtmdU9MRTNETnpKRll3MHE5dTVYdnZhdWtIS0pUTjA3SWtkcjg5eGdYYjY5bXdTSmhWemN2US14NXhnVkp3N3c3TTZlWjFsMXlEVFBzN3pIeHJNSUlOS0FkWQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
