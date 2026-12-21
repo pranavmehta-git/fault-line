@@ -44492,6 +44492,42 @@
       "historical": false
     },
     {
+      "id": "evt-f953bdee",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises - MarkTechPost",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTHJNY1B6elpKWkhSNTRhVTZnbGUyLW5YQ1FFUm1xblJlbloyNmJybnlUMXBheDh2ZWZKTDg0aTVVbW1DeEIxcnhVQTg4R1hNbVdfRFVyd3dyWkxUZThCVE9wclBFRGpfTGFnTFV1cUF2aWY5NmtMV04zZFlhYnZ5OTdURDV2M3VqX2h3N19VeTF4YjlobmFZ0gGXAUFVX3lxTE5Mck1jUHp6WkpaSFI1NGFVNmdsZTItblhDUUVSbXFuUmVuWjI2YnJueVQxcGF4OHZlZkpMODRpNVVtbUN4QjFyeFVBODhHWE1tV19EVXJ3d3JaTFRlOEJUT3ByUEVEal9MYWdMVXVxQXZpZjk2a0xXTjNkWWFidnk5N1RENXYzdWpfaHc3X1V5MXhiOWhuYVk?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": -1,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-689243c4",
+      "date": "2026-12-18",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "USA: xAI faces consolidated federal lawsuits in Arkansas over Grok-generated sexually explicit deepfakes of children and adults - Business and Human Rights Centre",
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeHpqcmQ2VDhSWlZjOG1pU2RSRHhhaWtvZGh3ME0wV3huQmh0Zk95azNNNFlrX1ozWTZrMUd1ODB5WjNCRlFCbWFwejhDUHVkVjdnOENMZmh3LXJLaVVDYUdBejBZSzdpV3cxVG5OUlJLakVwaWFjNFdOeWdWc1RNcTdzajJCRnZCaEFUYkhvR0ppa054T29xRWwxcXNBYmJUcnNRR3pabVhiSklpdVA3clpjd2I4QXFmakxCZ1QwWmtieG85TUVPSnYwSFAyVFRWSmxMUTVkZEFCelRiUWMyMkEwSjJXSWNXb0VHc3VlX09NQUI1dmRBRUhZWVd3bEpmOFVhZVQ3NzZoSzFo?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-45f695df",
       "date": "2026-12-19",
       "lab": "xai",
@@ -44579,6 +44615,22 @@
       "tags": [
         "safety"
       ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-46c47c90",
+      "date": "2026-12-19",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "Robinhood opens AI trading to 30M customers via ChatGPT, Muse, Grok - Dealroom",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRkVqYzJXRnc3SGx0NDIxaDNpcXlhQ0U2UlB5bDZjV3ZrU2tDaGQzdWtPcHJYdlVrY2JpYzBDLURQdVBLaUdyRWtreFZBUGpjTnBLXzhwbERMczNFa0pVZXJ2YjZkbzhRQ0dlNVJlSWp1NjVhWlQ4WVE0MjVFWDREWm1RcWtGenlWVE1pWkVzR2k0OWl0UHc2WmVYaGcxSS1C?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
       "source_type": "news",
       "auto_classified": true,
       "historical": false
@@ -44713,6 +44765,84 @@
       "tags": [
         "aws"
       ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-6c5d0226",
+      "date": "2026-12-21",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "When we look at AI all we see is ourselves",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a1fd0d38",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "SpaceXAI Faces Wrongful Death Lawsuit Over Grok\u2019s Alleged Role in a User\u2019s Suicide - AI Insider",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVU8zNXlORHNlUjJSd0dpZmozOWUxb25jNEk1Snh1YXlpckVEdUNXUUVOamlZSE5CVlJmN3N0N05JRHpjRC1KMlJiZHdKOTNVRHhhd2puSmlUWmlscHlCYXZKTGNnTEs4WGVIQUhrek9pY01VRmRSYUV1VGRHb1YtSG9LYXliNGIxSThIOEh1bjM5QW54dFowWHV1TG9rdFBSaUQwcDJWUFFxa1F4cy13TFJIQi1JUHllamc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-cc8836d6",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Gambling Advice From Grok Preceded Man\u2019s Suicide, Lawsuit Says - GamblingHarm.org",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qRWRqb1NPSWdCY3RjOU5LMlFQRno4NE5uT2pwaDhkb3BxSEVIQTNCMk9pWjViQWFxQWZkRV9oRGQ4X3hCS2tBTmR4T2lTV3hBZVlEYnJCUFhhLVJNejVoSWlia0tHSXVWYk9vUUxmZw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a24d65b9",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "xAI Engineer Claims He Was Fired After Warning Elon Musk\u2019s Team About Grok\u2019s Dangers - www.techtimes.co.uk",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUJxUDdRbWlxWHdOUElRbEtZQ1BkTHk5dDI0di1rakFNUXJEbW5jTUlxYWg4b2RudkNJS3FnWnBaZ25NRDBIMDhDZVBDc3hQU3hDc1psa0RMeHl1MERkN2ZCWkF3eUVMVUktRTlrTHRudDc5akdyXzZwbl9kdkVndEVJZFFBY0gxWG1nMVplaHQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
       "source_type": "news",
       "auto_classified": true,
       "historical": false
