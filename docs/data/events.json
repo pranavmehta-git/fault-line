@@ -44986,6 +44986,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-46a4c09b",
+      "date": "2026-12-22",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Family Lawsuit Alleges Grok Chatbot Fueled a Maryland Father's Sports Betting Before His Death by Suicide - Medical Daily",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOURmSlp1MTVNdGZidnE4OEFua0IxcnVJTHNUUktpT1JhRXhDYTBINGx4ZHFhbm8xV0hzT1lHUDNHRDZMbzRQMk9XNjh5anIwNVNBYTJlRlR4R2RrSnVLOGNyTVdfbnNCSDlramVxcDhFWGNKUmJ3eHVKN25NcHNEVm5uTzZtUFJqNk9GTW0wTG4?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
