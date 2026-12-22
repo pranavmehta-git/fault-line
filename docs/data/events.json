@@ -44966,6 +44966,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-f0b1aa27",
+      "date": "2026-12-21",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Musk, Ashley St. Clair Finalizing Settlement in Grok Nudity Lawsuit - Claims Journal",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wa3ZsLVZHQ2dGS21jQ2F1c19KeTQ2SXY5VzBtRmROOVlPQlFfbmxYUlFLQVlhSG4yLWdhWjdnajlWTXk3TElMeHhIY21nRVNkNjBBd1h5RmZ1TDBCMERUUmh5UkdiRU92Vlh4U3hhdXJIbm8?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
