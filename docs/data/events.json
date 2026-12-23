@@ -45096,6 +45096,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-773c96f3",
+      "date": "2026-12-23",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Is Grok Safe in 2026? Privacy, Kids, Agents and Deepfakes - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBud2ljc2dkSUhQSjQ0ekxlSTBTY25VWHVOcS12VTRIa3JSYXQ0NXBFV2JSTk1mRmtvX0hLeDBOQTBBVDc0blNyQQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "medium",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
