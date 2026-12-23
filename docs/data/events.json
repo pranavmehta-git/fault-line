@@ -45114,6 +45114,63 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-9d0861a9",
+      "date": "2026-12-23",
+      "lab": "openai",
+      "dimension": "policy",
+      "summary": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source_name": "TechCrunch AI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "medium",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-046bec74",
+      "date": "2026-12-23",
+      "lab": "anthropic",
+      "dimension": "policy",
+      "summary": "Anthropic\u2019s AI models could get better at evading oversight, safety researchers warn",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "source_name": "The Verge",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "safety"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d8bdbecc",
+      "date": "2026-12-23",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "SpaceX IPO (SPCX) Equity Research: $2 Trillion Valuation, Starlink, Starship, and xAI | Satellite Broadband and Reusable Launch Growth Create Historic Opportunity Through 2035 - Yahoo Finance UK",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGhaZFc5Mzc2ZnVacU5hSVR0b2Z0R1hXdnVVZVZsZFlVNW05YVVxTk9vWXRweGdFc09CbDI2ZHNJQ2h0elZrS2F4bkhDOWR2c0xSeVZkYWFpdWVEZTZnc1czMFpTb0hnN1gzNGMtQTl5YnhhZnNYRDVzYWpGQVNQT0lxdWNlSTA?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": -1,
+      "checklist_items_affected": [
+        "D2"
+      ],
+      "confidence": "low",
+      "tags": [
+        "valuation",
+        "growth"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
