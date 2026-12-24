@@ -45171,6 +45171,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-6a41f820",
+      "date": "2026-12-24",
+      "lab": "xai",
+      "dimension": "resilience",
+      "summary": "Form 4 XAI Octagon Floating Rate & Alternative Income Term Trust: Benjamin McCulloch (Secretary & CLO) For: 22 December - Investing.com Australia",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZS0xMmNEOGxoT2F2UlIzTENKa3dWRmxVaFFKckJ2a21yaXB6bUpqS1pTalZWU19fdWxOTkV5YzlDZk9UZGdCaEEzczE4VGlJNmpPVWNEQjllTXpKRFpwQkttN1dzdXMwNVFRUUZ1czhkQm9ZbE9XV3BOUEt2WlQtaTFwUjlYaGtMbnUwSTRJR2JKd002XzhTR0dpMXBwRjR4ckk5MUJKVy0zMDgtUXc0X091azNaMWYyZXhNbW45X2Y2aS1IcjhGZkRqeThHaHRScVJpM214Yk1ZLUdXeUZ1RDR5ZkFJZmlkdUtaODhCYjlMM3FZZGhNTnJqejU4akNjVWRidg?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "E1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
