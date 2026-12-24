@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T13:01:08Z",
+  "last_updated": "2026-12-24T22:23:49Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -517,7 +517,7 @@
           }
         },
         "policy": {
-          "score": 0.4,
+          "score": 0.43,
           "max": 2,
           "items_triggered": [
             "C1",
@@ -530,8 +530,8 @@
               "corroborating_sources": 2
             },
             "C2": {
-              "intensity": 0.281,
-              "evidence": 0.391,
+              "intensity": 0.305,
+              "evidence": 0.438,
               "corroborating_sources": 2
             }
           }
@@ -616,7 +616,7 @@
           }
         }
       },
-      "events_count": 1066,
+      "events_count": 1067,
       "last_event_date": "2026-12-24",
       "top_drivers": [
         {
