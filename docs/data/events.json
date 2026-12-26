@@ -45207,6 +45207,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-a682d051",
+      "date": "2026-12-25",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run - CEO Economy",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
