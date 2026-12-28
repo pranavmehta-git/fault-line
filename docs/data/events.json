@@ -45261,6 +45261,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-bdf3989d",
+      "date": "2026-12-27",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "SpaceX's New Southaven Factory: What It Bought Near Colossus 2 - Tesla North",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNUxGZy13UVdTblRRM3VNTjF4MHZHYmx2eGFSSE9JTXEtXzdMd3lpUHlsUzNTWk5pazNKMVpnOUtzSHdDOEt1NU9qNjlyd05jMXdKMmpvUk91M2VtQmtoNzBPeXRveUVWTUVvdFRISHVGUWVhbFh5UkNENk5seUJaNzVnVzE2cjY5MlNVMzd2MENoQk04V05lN3lB?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
