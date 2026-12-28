@@ -45279,6 +45279,40 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-ce2d57c9",
+      "date": "2026-12-27",
+      "lab": "openai",
+      "dimension": "demand",
+      "summary": "Best of 2026: SpaceXAI\u2019s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing - DevOps.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFBYZEZhQW11bUNtTlVUbUowRVFrSUdjYkFhX2huNVRxOUI0YnMybXVza0RVMlc2ZWZPZTFFcnFrWXFUWXdKcFVZYURWdHhOZ3dlTjN6Wl9hVDN0UWJyX2wwR3RxZFY1bUE0MW5lbHFiOFlucE9CNDV1YUo4bDdUQi16ZW11ODVZdFZIUmFkeGJ2Um14cUFNbXVXM3h2OUpXeHFnbGhrZTE?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-2c7f4829",
+      "date": "2026-12-28",
+      "lab": "xai",
+      "dimension": "societal_impact",
+      "summary": "Grok Bot helps automate professional tasks while Silvia manages household finances, Anthony Pompliano says - Traders Union",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZG5VMjRjVmx1SmJfcmVtRXhzaGNNUHRHSzdQd096TVB6UWZleGhnRVQzMFNoNmRfLXdDUVRNMUpHUkdTbERmTlVPcnFtWkxYU2VXTm13eXFpeGhFWWlld3pESDFlclg1SDFxSXNrOXNjUmJPbzkzSnZYYUVTQllTQkU5MjBxelFvMmRn?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
