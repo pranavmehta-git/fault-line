@@ -45369,6 +45369,24 @@
       "historical": false
     },
     {
+      "id": "evt-d5a26ff4",
+      "date": "2026-12-28",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Musk: Grok 1.8T Is \u201cMeeting or Exceeding\u201d Every Public AI Model at Chip Design. That\u2019s a Threat to Anthropic\u2019s Lead - Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2R4MmFLTm1TNl8yTEF1NTlnYXFFSWo2cThQZExIRjBIQ3h3QTMyME1uaXBhUjJZNkE4b2tORWktR0NxNnNhTmFnc3NUb3BhdnRBaENIeDRLbkZNcUlkaHo5eEZNa1FWRVNUVkVJU0hpYzRLNzA2bFpyNmczeVhTZ19UWnpFeGZUSU1tc1dNRQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-6742d567",
       "date": "2026-12-29",
       "lab": "xai",
@@ -45382,6 +45400,27 @@
       ],
       "confidence": "low",
       "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-8ca3d8cf",
+      "date": "2026-12-29",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "SpaceX 2026: $14.6B Q3 Revenue, xAI, Cursor, GPUs - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNmxadTRRSVFkUjY4OVZBeVNmRjE1bC15OFhlT2xnQURSRm8wMkN5YzhGYzNyZDlVaF9lWVBRdzc2Qnd0OXE3WXRXRGlaWWNEZVRCTkF1MnpCMWxNRXJNbVRwQlA5a1c3TlliaWlBeEhKV21sWUdDNTF6SUpQeGxwREZscnRGVnY2SVVuN3BkSEd3UElLaWpz?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu",
+        "revenue"
+      ],
       "source_type": "news",
       "auto_classified": true,
       "historical": false

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T01:24:25Z",
+  "last_updated": "2026-12-29T14:20:48Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -448,7 +448,7 @@
           }
         }
       },
-      "events_count": 279,
+      "events_count": 280,
       "last_event_date": "2026-12-28",
       "top_drivers": [
         {
@@ -616,7 +616,7 @@
           }
         }
       },
-      "events_count": 1073,
+      "events_count": 1074,
       "last_event_date": "2026-12-29",
       "top_drivers": [
         {
