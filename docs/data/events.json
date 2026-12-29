@@ -45297,6 +45297,24 @@
       "historical": false
     },
     {
+      "id": "evt-fed917fe",
+      "date": "2026-12-27",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Musk: Grok 1.8T Matches or Beats Public Models at Chip Design - BASENOR",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamNFenJWcE42YlZwZzM2SGp4MTJzVWdNYXBNWGtDYXhGaWVxSUJQcnRaTmtZRTMtZ2VVTllPSTNEYTNsemxoOEdlMFo3b1dabEtKSFU3Ti16VFFiRkR0bDBxbjZTaDlFVDdWcHp1aUI5NkVYTzlfYUlnUTYyVWFXeC1nNEdZSk9vQlZKcy1hd1ZTeGRtMzhPb3dHdXp2a2RySUhobDlIVG1pQU9OWWxQQUJoWmNIUQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
       "id": "evt-2c7f4829",
       "date": "2026-12-28",
       "lab": "xai",
@@ -45307,6 +45325,60 @@
       "impact": 0,
       "checklist_items_affected": [
         "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-35ae8125",
+      "date": "2026-12-28",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Musk Says Grok 1.8T Matches Every Public Rival at Chip Design, Taking Aim at Anthropic's Stronghold - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlQ2RDaXA2emg0VXNhclpBWTBaZ015UmljZy1WbGRIR3JyTE5xanJtSXNadkV3bklkdlJJbEFxczhYSDhSYS1aQ1ZZTHFlVjlNc0lHTDUzcFB1OENZNlJHRHpTTHRRRmJkVmNzTEZfd0ZEb3h4UHc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": -1,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a8fa68df",
+      "date": "2026-12-28",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "Musk: Grok 1.8T Is \u201cMeeting or Exceeding\u201d Every Public AI Model at Chip Design. That\u2019s a Threat to Anthropic\u2019s Lead - TIKR.com",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPejNhLTVseWliMXVHbEZEbnE2bmJjNktYTDRyWTc4THY4b2hyeGx1bHNpV05GQTViX3lNbTJRcVliaXJLMW9WLUFDYjRXVjNlYTNheUFtbmg2TkF1U05URWxCbXBJaldseXRxM3h6M2k4OW1HamJiQ1F2N3Q4a3NOdDQ5LWdzclVaZXFWNGEyU3lxSXhzMXZNdk5xNWQ0SXlXaHplMjFFZGNFVUVXYUJzMGVJQ05ONTFBQlgzMFQ1TVBNd19oT2RiNmVDckI3YS02?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-6742d567",
+      "date": "2026-12-29",
+      "lab": "xai",
+      "dimension": "resilience",
+      "summary": "Form 4 XAI Octagon Floating Rate & Alternative Income Term Trust: Kimberly Ann Flynn (Vice President) For: 23 December - Investing.com Nigeria",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHlwRzF2WlFhVi1BNExlMGtybnRzSmQ2eEZEdnZuYlJFeEhIRGk2RXc5RnRhQ19ETURld2VFUUQ2eThRYVZLM3hiSHpNWk1pM2pGZ29TQV9sdkstdmIwTXByRk5kNVhiaXpDWGtkbXp6RVROR2pBYmh3NW0zSHc2Q2dsTnRpSDVNcjkwbDQwQ2F1N2Y2cDVtZlZPUnNvYUVZNGdiWi1CZzd3bVNSWEd3dWVpNFdkd3pJZXp3a1F5OHdCVTJOcTEzbW5VVWtwMFdFUkN2OEJ6eXpSUWZCdFo5aXY4WlQ0cHo1NVB4MWFoQUxFb3RvVExtVUpiNnVDN3dhMjhWag?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 1,
+      "checklist_items_affected": [
+        "E1"
       ],
       "confidence": "low",
       "tags": [],
