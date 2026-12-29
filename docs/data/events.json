@@ -45424,6 +45424,26 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-ec6896ad",
+      "date": "2026-12-29",
+      "lab": "xai",
+      "dimension": "cloud",
+      "summary": "Grok AI Suicide Lawsuit Claims Misleading Sports Betting Advice Contributed to Death - AboutLawsuits.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ3pkLXJCb2hRQVN2OG9DUW0tbHp0UmZiQnBQakNCVGk5RmZiZEpzQ3Z6N1g3UTVqMVJXUW5lcnpudDFnak4xOVU2V2NJUnBxeUJSR0RKTGVBcndRZGliemswMmdvc2NjbHFXWlZqRmlCQi1jWTNCajJYUnlYbnEtdFUwUTY0ZmZ1bWkxdXZyc21xVjlGZE5CeHZ6ZHNxdmVsd2RpODNoRkw4Zw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "B1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
