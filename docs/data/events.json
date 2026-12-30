@@ -45464,6 +45464,24 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-de48f944",
+      "date": "2026-12-30",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Key facts: SPCX guides Q1 2027 revenue; acquires xAI, Cursor; seeks FCC Lunarlink launch - TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcFdJZVVEX3ZQTmpEdXNXQlB2OWt3SV92OUM1U01MV3BJV2tNZ3NyLWJKc1U5TUhPaTJXd2E4aTNjalM4bGd2a1lhZEFYTTJ0blFHd3BISHBWY3JwQWdsVjFQdVFibGhPZmN5NnNlVUdHa3JnM21rZmZSd3VFamxPaUVrWXNVTHg0eUNhek1lS2lvU0RYVk9rQUFOWUhrWWVaOFZ6enlQdWJIRFJ1Y0drMVpTdi13ejVPSWpnUkNVT29keHdESEZlUnQtc1ZHZVAta05pelctSVN4akw4QTFj?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
