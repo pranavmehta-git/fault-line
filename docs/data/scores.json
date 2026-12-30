@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T13:29:28Z",
+  "last_updated": "2026-12-30T23:09:26Z",
   "scoring_version": "3.0.0",
   "methodology": {
     "half_life_days": 90,
@@ -149,7 +149,7 @@
           "items": {
             "A1": {
               "intensity": 0.676,
-              "evidence": 2.089,
+              "evidence": 2.091,
               "corroborating_sources": 8
             },
             "A2": {
@@ -280,8 +280,8 @@
           }
         }
       },
-      "events_count": 909,
-      "last_event_date": "2026-12-29",
+      "events_count": 910,
+      "last_event_date": "2026-12-30",
       "top_drivers": [
         {
           "item": "G1",
@@ -388,7 +388,7 @@
           }
         },
         "societal_impact": {
-          "score": 0.98,
+          "score": 1.0,
           "max": 2,
           "items_triggered": [
             "F1",
@@ -396,8 +396,8 @@
           ],
           "items": {
             "F1": {
-              "intensity": 0.598,
-              "evidence": 1.488,
+              "intensity": 0.617,
+              "evidence": 1.61,
               "corroborating_sources": 6
             },
             "F2": {
@@ -408,7 +408,7 @@
           }
         },
         "talent_governance": {
-          "score": 1.29,
+          "score": 1.3,
           "max": 2,
           "items_triggered": [
             "G1",
@@ -416,8 +416,8 @@
           ],
           "items": {
             "G1": {
-              "intensity": 0.693,
-              "evidence": 2.258,
+              "intensity": 0.707,
+              "evidence": 2.416,
               "corroborating_sources": 6
             },
             "G2": {
@@ -447,19 +447,19 @@
           }
         }
       },
-      "events_count": 280,
-      "last_event_date": "2026-12-28",
+      "events_count": 283,
+      "last_event_date": "2026-12-30",
       "top_drivers": [
         {
           "item": "G1",
           "dimension": "talent_governance",
-          "intensity": 0.693,
+          "intensity": 0.707,
           "corroborating_sources": 6
         },
         {
           "item": "F1",
           "dimension": "societal_impact",
-          "intensity": 0.598,
+          "intensity": 0.617,
           "corroborating_sources": 6
         },
         {

@@ -45482,6 +45482,76 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-096ed994",
+      "date": "2026-12-30",
+      "lab": "anthropic",
+      "dimension": "demand",
+      "summary": "SpaceX Said to Have Secretly Trained Grok on Claude, Made by Its Big Customer Anthropic - www.trendingtopics.eu",
+      "source_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80YnREOGItYjZybTdBX3lIemFXeUZpVDdDQU5iaWtfdEdqWUExbDZPazNVS2NIM2lhZmREeGI5Ny0tS281dWVWSE4wRmp6RVJWeTJNbzV0S0U2Z1R2STVTeFc3VkdmaHhHQURPZUlOdkd4bmZQRjFj?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-60eaaa8d",
+      "date": "2026-12-30",
+      "lab": "anthropic",
+      "dimension": "talent_governance",
+      "summary": "SpaceX accused of secretly training Grok on Anthropic's AI, shares fall after report - CEO Economy",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzZXblBhUjJFSjRYdWhSLXdzTmktaVFvblBCQjI1Tmx4MV9VQ2hSbWxsU2pTZVBZSXA5Wl80STVhZmx6alY5Yk5NOVdMV2ZOTWFEcllLaGcwa1piQkliVEJ5cXQ1UmdjOFRxX3RndU8yVW56WHNBVGVjcmxweU5jVk4zZERTYVdqWG5yZDVraWs3dV9qQlN3SkVtMXF5VjlhZWc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-32477e4d",
+      "date": "2026-12-30",
+      "lab": "anthropic",
+      "dimension": "societal_impact",
+      "summary": "SpaceX and Tesla Lost Claude Over Grok Training as Anthropic Faces Its Own Privacy Storm - Startup Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd2M1ZnA1VVpqRUlla0huZHdFc3pfdlBybDd1VWVwQm9wdVdlVXBPeUt6SlhEcF9MVk0teE10dklLMUgtclRFaUxhRUt0bFJ4cGo5dEhSNU5oOWlPajNuTzF5VF9pYkNRWDJIdU5YaW12N2hJMXpkdFdUWmY1dUZ4QUtaaEttaVg4UTJIR0dJN2MwbDFFZExUR3VsX0tYOGR4cVM1WWtOalQ3R25DQmVVbXYxMkFOR00?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "F1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-0ee2289e",
+      "date": "2026-12-30",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "Top Midday Stories: SpaceX Covertly Used Anthropic AI Models to Train Grok; Oracle Arranges to Borrow $15.7 Billion to Buy OpenAI Chips - Moomoo",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0wwX2QzUTJHQkk5R2YzTXI0QXRlSUFvNVdxMDBnY1dGdDk4ZGdjejR2aFBzZWVqMHRqZFgzTjhsZDlTUVlYVm4wWHduUl9KSlhTUDFDTTBJY1QzcDczTU53ZXpNQVpuNEZFYUxnYnQ3Qm1oNzMtbnNBWWxzZ2djckdHZTNIZjFlcVp1Y2FCTVRuRTNoazZQMUVVM0JiREhvZGlZbmVqSm9WQQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
