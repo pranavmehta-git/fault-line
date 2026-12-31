@@ -45552,6 +45552,63 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-f9653ce9",
+      "date": "2026-12-30",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "SpaceX Spent a Year Training Grok on Claude's Outputs Until Anthropic \"Shut Down the Operation\"\u2014NYT - Mezha",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZDh0TGh2Vmotb2hObG1NdHE0dlhuLTBjVzVHOV9henRQS0RWNU4xR3VGa3otR0xSQURFOTFMYmU2XzBKTDlQREJyT3U2VmNTOVJhZ0wwbXV0UkR3WG9JYjNSMjZVclZ6dWZFTWo3cy1ad1VYRzZyOXZpdFNVaTVuLWp1Y0jSAYoBQVVfeXFMUEUwT254anVMbTVDanJoTVVvT2VVNF8tNS1zcGJvUzBQaWNaWWNMWUdXWk9ZWWxMZVd3VF9YOWJKWHBpSjk4SlhWZHhDTjJ6bzluMWE5RUhldHdFSkRpVDd3ZkN6V2hrUVIwcUp0ZGx0RE1DSjRiMGdfeXNzR1J6V3VpaTgtZjV1QVpB?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "tpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-e882d1d1",
+      "date": "2026-12-31",
+      "lab": "anthropic",
+      "dimension": "talent_governance",
+      "summary": "Musk says he, not Anthropic, cut off AI access amid Grok 'tainted data' dispute - CEO Economy",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWm1YTkdFSG1BWlE1UHFlaDJxTW5TdWNwSVJnRU5jMVFsSXZYWTNFUFp5UU92cVNTVk01Y3VKU0hqWHJiUGlmWFZKeXJlcEYxRjg0THVuMkFUZ2ZkRVQzY1ZzNEpMdm9GU0lTUEIwc3czRGFfZzFQdld6RHdOOVE3VzNGaExLN3g2aUMxdGR0UDZxUlFtN3dZd3VudmdZQ3NQTl9v?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4629fd55",
+      "date": "2026-12-31",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus - digitimes",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNXYTJLVVVpNE9VUVY1QllaaHBVWjBqTnlPOVJQbVNMeFJMZlpteDhYVzFpc1BCM1RFM3hfckd5M0RaV1hnSVZNaGRJOXk3Wk5iaGZSTmRjMkJKZzNVcUVGb0k3VnNISzZrYVotcnRXemh4eHdvY0QxOVhTbjM5ODhudGk1RXg1RFZiZVhheGliWFU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "gpu",
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
