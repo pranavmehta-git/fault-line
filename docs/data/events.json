@@ -45609,6 +45609,100 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-db3550c4",
+      "date": "2026-12-31",
+      "lab": "anthropic",
+      "dimension": "talent_governance",
+      "summary": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta - Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVAwVklhZm1yN3c2cmRBbEE2d1ZYOXFTSXdRSVN4Yy1KemsySExoeUpWMkpIV3ZEOWtTbnNJX1hYdF9kQlduVV8xNENrMjBHM2lGUzJNQzNJTFlIQXBYLU5TMm9YbXpVTTJnTHYtZ0hoemVpaTZTQk9FZjItMzJrX3k5SzhKQUlUdDFjam1Ja25TaE9uWjdERFBHYjhMaWlwYW12eU1NUXlUeHNYYVVvSXducDdlTHdqZnFfMHpMdTNnZ2VUa2VLbFdtT1BVRVpsU1BTSVd3?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-cf0e2ded",
+      "date": "2026-12-31",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Musk says Grok 5 maxed out Starship test-failure evaluations - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9neTVCXzluMlFuOVlpM0tZQTl0ZjZ2UUNKclhJMGpFVHNSZng3ME9Bbzg5NERYYUpIcDI3b1ppdG0xU256bVpQUFNBNUhhQklEQzYtWFdlRWdVbmhVZ0sxQzZNUXFDc1IxMW5LVVB6emFNdF9L?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "D2"
+      ],
+      "confidence": "low",
+      "tags": [
+        "valuation"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-4e210846",
+      "date": "2026-12-31",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "SpaceX says custom GPU code lets Grok 5 serve 5x more tokens per GPU - Crypto Briefing",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3dlFnSHpQcTA4UXhkQzkyVTBBVlVBdWk5NmNzSFk4WWlBalBxWFppc2E2Z204b1YyY2ltU3dtRkxFQnlaVFBFNmpfdWdzM2wwOVE0MEZnSDdoaEdaOEhRVmUzTjJxMUU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-63aab6ba",
+      "date": "2027-01-01",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Elon Musk Trained Grok 5 Using 220,000 GB300 Chips in Just 11 Days on New Year's Eve, Breaking Silicon Valley's Big 3 Tech Giants' Long-Standing Dominant Pattern - 36Kr",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTa3VCLV9oRm80LUFrN2V4dGdsU1BQclhCQnBPdExXRzVaSkVqa0sxSklxeWw5Y0EtX0NvVWR2ZmN6VGhOUlJyUlRvZFRjWVlWNnJj?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-049957f8",
+      "date": "2027-01-01",
+      "lab": "xai",
+      "dimension": "talent_governance",
+      "summary": "xAI opens closed beta of 1.8 trillion-parameter Grok 5, doubling prior benchmark score - CEO Economy",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV1dPRnIxR1FkdVlmQkstb0wwWVFLeGE5TzdxUW9TNkVOSUxNQms4TGVFRWdsNmlHaGpZX1VIbUZQX2sxaHlYZjI5VGttWWMzVW1mWjJGeEFEVEZkdDUxcmhEdXIxTEhQblJEclh5c1hNR2Z4alNhZzBWUE5SRE9namZwUGpLdkdCRGh3RmxwX0RTMGpYdW9CRzNUbzRkMDhYQ0E?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "G1"
+      ],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
