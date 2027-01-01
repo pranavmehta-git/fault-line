@@ -45703,6 +45703,46 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-a9763a30",
+      "date": "2027-01-01",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Grok 5 Beta Drops at Half Price: Engineering Evaluations, 576K Context Economics, and API Hardening + Video - Howl.Link",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9Za200by14WGZCQm95T1R0THJDWjd6T21YWDkyV0dfY0tleDJtNTdqenNwTE1Zd0dheEhr?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "D2"
+      ],
+      "confidence": "low",
+      "tags": [
+        "valuation"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-f1283f3c",
+      "date": "2027-01-01",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Grok 5 Beta: 220,000 GPUs, 11 Days, 100T Tokens - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeDZhSERCS0lURHNjS1FFMWlleWRFMTV5WG1nOUFOSzMxZmNySjJnSjVFV05zNk1MMzgxanZZbzkyLVNoQ2I2YktwUVpadW1oNlVLWk9QVzdhQVpmcDZZVnBqZnVOdC1jQjBRZ1A2c3B1NUtXVmROZGZ3S0VySjlFTGpzbC0xeVNsRmFEVzlWcw?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "low",
+      "tags": [
+        "gpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
