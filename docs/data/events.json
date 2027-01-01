@@ -45743,6 +45743,27 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-b2cc3b39",
+      "date": "2027-01-01",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "SpaceX Says Grok 5.0 Saturated Its Rocket Guidance Test Suite After Training On 220,000 NVIDIA GPUs In Just 11 Days - Wccftech",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYkxUdlJSSHVsdGw1NGZBY21qdVdQUnR2R09XdGEwZ0lDQUZ6cmdqaGpWcXI2bGVjLVJkM1ZFdldnT0tyaGhFNVhWSS1HMmU3dXlXNGRNOUc5NjJnOEppMm1ITXdRNWRNTjZGSjVHdnhkV1Z3VFJGak5qNEdJMjktRVo0elluMlo0RldxanFQV003Y0xPSW5aenIxWTZjdldrZlFtek1QZ2hRMjNoN1d4R3pQODV5dWJuR1ctLW9mSVFKcGRPYkR5Y3NuSHNmLU1iY2fSAdcBQVVfeXFMUDI5MWFKbHdEOTNxT3hBb2ZkcTVfZW1hUHVpX0lpamVDMnMtZm93NHEwY0UzdGNhNEFDOEhMOGU4YlBuM2RmRTZtTGlOeWJZdkQxbGZLa3FuSTNLd2w0Y2k3SndwQ3c2bmRUb1AtRVhxYzdtMV9sQzQ4TXVhMWxqc1k4OVBXNUpZczFfMnlqb0dQMDJ1U1BhN3NvTkZaMHVzVEQ3OG9UdHBhWjBiZHQ0dzdsZkhkYjFLWVNhMUFQY0pjTG8yWFFHalV6bEY3dE5UbDUwRDFRQTQ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [
+        "A1"
+      ],
+      "confidence": "medium",
+      "tags": [
+        "gpu",
+        "nvidia"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
