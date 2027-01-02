@@ -45780,6 +45780,114 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-32e2226d",
+      "date": "2027-01-02",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says \u2014 'Scaling Laws' Are Back - Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbGpSdkNBLUxaUFdFMjI3dno2QVhSRWZ4R0NHTkNIdVExNF8xYkt1REUtTlc4dDdhUFJYTDlXT21jMXQwMzlDNW1weDFfQWlFRUNGWU9jV29pdmowX3FndWNkVW1IUk83cUdWRENZY1gyRnZGaktReWdJalY1RU1xWk9IUzdySzQ3a2VkSG5PS2g?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-da3093ed",
+      "date": "2027-01-02",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "Key facts: SPCX connectivity revenue up 69%; NY AI-law registration; Grok 5 beta announced - TradingView",
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbFM3MVhqbURTbXU1RHdNSnFReVVKLTZNRWViY1UxUnZZQmdZNG5JaElsY2JnUl9jY1RZbmRlNmo1LWIyZWNHN1JWcXRScjRHUnFvQnBibndzZHZNd1VfTGZYOVFERy1walRnRTFWZlBwQ3ExbGMzUFlONG9kNzdabHVvZWgwcXV2eUJhNHktcDhaaDN1WnpOYWdDblFWUEpvRm5hRzhmT19ldnBQb3c0T0wwZWcwZWRCX1V1eF9oMEV2ZERVMS1teUpOYnpJN191cFg2WUpfb3YtVWdIdnVSWnhB?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "revenue"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-a9aa4036",
+      "date": "2027-01-02",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says \u2014 'Scaling Laws' Are Back - Stocktwits",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMlRJd3YtMHA0TC0wREpPUjVkTUdnM2dCbG5sbF9UWFprYkFRdVZEUkFwaFQ4UnBEclVwQjZUMTRnWjJxRFVZTWIwMV95Rjk0V09neVA2QUZVbFpkQVdIYmRZQms5bVIxQTItdWJVQ29tTUNReUFsQmFuU0JBUzRZVk1sOFZpdEdENl9lWVJ0Mk5Xb1ZRQWJOUmZacVlJLWNwWXFmRzc5VUZZLXhGYWd6VnFBZWdVSU0?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "aws"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-300f720f",
+      "date": "2027-01-02",
+      "lab": "xai",
+      "dimension": "compute_chips",
+      "summary": "Best Grok 5 outputs from the limited beta so far - TestingCatalog AI News",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFBOOFBxSjE5R01lNWxYNkV0SWxwYWpLbk5tQkVJOWtOZTVoRlB3MXJlOF9wRmVMeFpuMERCekpXSWl5ZGpVWmo0WjJMMFdzTHh6X2ZYY1Q0VWRIMFVLUXUyTHB5aHhDRmJ1UEpzZW9IM0hnUW9FaTYtRnlCdjRFRkdYSGlxTEU?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "tpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-8b9b9bc0",
+      "date": "2027-01-02",
+      "lab": "openai",
+      "dimension": "compute_chips",
+      "summary": "Can you train on Grok 5, OpenAI or Anthropic API outputs? - Kingy AI",
+      "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EWnd0Ql9zU3kxWFViemg0cHFfLWRZVnVoQ1dKSWd1Y0JMUzItNnljVUstZThUM2Y4U1NHbmdza04zWllCWEpWVEpXUVhwWEpFVTJOWXZXbGRfbW5CTkF1cUk2dGdYQ1NjMklpbg?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "tpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
+    },
+    {
+      "id": "evt-d6c30416",
+      "date": "2027-01-02",
+      "lab": "anthropic",
+      "dimension": "compute_chips",
+      "summary": "SpaceX Accused of Training Grok on Claude Outputs as Musk Pushes Back - Wowtale",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMzVLTk1CVnJaZnQtLVl2aEI0dkU1SWVJUDM0cVRRRHJuTDVaMzJqVE0xZnJFdTMwSXZReFZGQnVIMUVPX2dxRUVrY0swSGdKTmpJ?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [
+        "tpu"
+      ],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
