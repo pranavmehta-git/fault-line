@@ -45764,6 +45764,22 @@
       "source_type": "news",
       "auto_classified": true,
       "historical": false
+    },
+    {
+      "id": "evt-da1f42ad",
+      "date": "2027-01-02",
+      "lab": "xai",
+      "dimension": "demand",
+      "summary": "SpaceX Loosens Grok Commercial Terms, Allowing Customers to Use It to Develop Rival AI Models - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DX08yZzhOZmlxNE5pU2RGYlVMbmtDV0NzSy1jYTdETjhSam5ZUnF1UmswMkZrUjhkMUluZHJHVzhTakdpd2RZTFNZLVpGNjNSLU4xLTNMbzBiX1RpcFhGdWw0dGRVdGxCRjNMZnllM1RkZk1SQmc?oc=5",
+      "source_name": "Google News - xAI",
+      "impact": 0,
+      "checklist_items_affected": [],
+      "confidence": "low",
+      "tags": [],
+      "source_type": "news",
+      "auto_classified": true,
+      "historical": false
     }
   ]
 }
